@@ -1,0 +1,16 @@
+{
+  "dataset_url": "https://github.com/omidkashefi/ArgRewrite",
+  "commit": "a433be296c3d3566754106f64d16dbf48182bc00",
+  "paper_url": "https://arxiv.org/html/2206.01677v1",
+  "paper_sha256": "3dfd9f5d23ad9678b2d023c3f3a53baca7db1aeb789e92800a8472c332af47e9",
+  "license": "CC BY 4.0; Kashefi et al. (2022), doi:10.1007/s10579-021-09567-z",
+  "assignment_location": "Appendix A, blockquote",
+  "rubric_location": "Appendix D.3, Table 8, all 10 dimensions and 4 level descriptors",
+  "transformation": "HTML table serialized as criterion + level + descriptor; HTML whitespace collapsed. Drafts UTF-8 BOM removed if present and line endings normalized only.",
+  "source_reading_status": "Not recovered: absent from released repository; paper describes but does not reproduce or identify it; project site unavailable. No substitute reconstructed from essays.",
+  "input_policy": "source_reading is null for every writer, model, and condition; no external fact-checking; do not infer what missing source says.",
+  "reference_policy": "Only prepare_inputs.py reads reference/. runner.py has no reference reader or configurable input paths.",
+  "original_split": "No existing benchmark split found in workspace or corpus; original interface groups are not pilot/evaluation splits.",
+  "split_sha256": "6c5d829d1741d084735a1f50f9b66f23c2df51940177f9a6163bfb96fb4b0605",
+  "records_sha256": "8e5ee94375acc5fc218ac43f6153e09450b2ea74ebaf50ea4b5a13dae5b102fc"
+}

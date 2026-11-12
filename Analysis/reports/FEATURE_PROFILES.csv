@@ -1,0 +1,1198 @@
+model_id,condition,question_id,target,dimension,usable_texts,yes_texts,no_texts,unresolved_texts,yes_rate
+openai/gpt-6-astra,R1,AR01_F,Thesis and position,F,76,76,0,0,1.0
+openai/gpt-6-astra,R1,AR01_S,Thesis and position,S,76,69,7,0,0.9078947368421053
+openai/gpt-6-astra,R1,AR01_I,Thesis and position,I,76,20,56,0,0.2631578947368421
+openai/gpt-6-astra,R1,AR02_F,Supporting claims,F,75,70,5,1,0.9333333333333333
+openai/gpt-6-astra,R1,AR02_S,Supporting claims,S,75,50,25,1,0.6666666666666666
+openai/gpt-6-astra,R1,AR02_I,Supporting claims,I,75,37,38,1,0.49333333333333335
+openai/gpt-6-astra,R1,AR03_F,Evidence,F,76,76,0,0,1.0
+openai/gpt-6-astra,R1,AR03_S,Evidence,S,76,25,51,0,0.32894736842105265
+openai/gpt-6-astra,R1,AR03_I,Evidence,I,76,76,0,0,1.0
+openai/gpt-6-astra,R1,AR04_F,Attribution and citations,F,76,65,11,0,0.8552631578947368
+openai/gpt-6-astra,R1,AR04_S,Attribution and citations,S,76,7,69,0,0.09210526315789473
+openai/gpt-6-astra,R1,AR04_I,Attribution and citations,I,76,61,15,0,0.8026315789473685
+openai/gpt-6-astra,R1,AR05_F,Reasoning,F,76,76,0,0,1.0
+openai/gpt-6-astra,R1,AR05_S,Reasoning,S,76,56,20,0,0.7368421052631579
+openai/gpt-6-astra,R1,AR05_I,Reasoning,I,76,76,0,0,1.0
+openai/gpt-6-astra,R1,AR06_F,Opposing views,F,76,76,0,0,1.0
+openai/gpt-6-astra,R1,AR06_S,Opposing views,S,76,73,3,0,0.9605263157894737
+openai/gpt-6-astra,R1,AR06_I,Opposing views,I,76,7,69,0,0.09210526315789473
+openai/gpt-6-astra,R1,AR07_F,Response to opposition,F,76,76,0,0,1.0
+openai/gpt-6-astra,R1,AR07_S,Response to opposition,S,76,30,46,0,0.39473684210526316
+openai/gpt-6-astra,R1,AR07_I,Response to opposition,I,76,72,4,0,0.9473684210526315
+openai/gpt-6-astra,R1,OR01_F,Overall structure,F,76,74,2,0,0.9736842105263158
+openai/gpt-6-astra,R1,OR01_S,Overall structure,S,76,54,22,0,0.7105263157894737
+openai/gpt-6-astra,R1,OR01_I,Overall structure,I,76,52,24,0,0.6842105263157895
+openai/gpt-6-astra,R1,OR02_F,Paragraph organization,F,76,50,26,0,0.6578947368421053
+openai/gpt-6-astra,R1,OR02_S,Paragraph organization,S,76,13,63,0,0.17105263157894737
+openai/gpt-6-astra,R1,OR02_I,Paragraph organization,I,76,38,38,0,0.5
+openai/gpt-6-astra,R1,OR03_F,Connections and transitions,F,70,17,53,6,0.24285714285714285
+openai/gpt-6-astra,R1,OR03_S,Connections and transitions,S,70,14,56,6,0.2
+openai/gpt-6-astra,R1,OR03_I,Connections and transitions,I,70,2,68,6,0.02857142857142857
+openai/gpt-6-astra,R1,LX01_F,Word choice and precision,F,76,51,25,0,0.6710526315789473
+openai/gpt-6-astra,R1,LX01_S,Word choice and precision,S,76,2,74,0,0.02631578947368421
+openai/gpt-6-astra,R1,LX01_I,Word choice and precision,I,76,49,27,0,0.6447368421052632
+openai/gpt-6-astra,R1,LX02_F,Register and tone,F,76,8,68,0,0.10526315789473684
+openai/gpt-6-astra,R1,LX02_S,Register and tone,S,76,3,73,0,0.039473684210526314
+openai/gpt-6-astra,R1,LX02_I,Register and tone,I,76,6,70,0,0.07894736842105263
+openai/gpt-6-astra,R1,SE01_F,Sentence structure,F,76,34,42,0,0.4473684210526316
+openai/gpt-6-astra,R1,SE01_S,Sentence structure,S,76,2,74,0,0.02631578947368421
+openai/gpt-6-astra,R1,SE01_I,Sentence structure,I,76,32,44,0,0.42105263157894735
+openai/gpt-6-astra,R1,SE02_F,Sentence clarity,F,76,18,58,0,0.23684210526315788
+openai/gpt-6-astra,R1,SE02_S,Sentence clarity,S,76,8,68,0,0.10526315789473684
+openai/gpt-6-astra,R1,SE02_I,Sentence clarity,I,76,10,66,0,0.13157894736842105
+openai/gpt-6-astra,R1,GR01_F,Grammar,F,76,42,34,0,0.5526315789473685
+openai/gpt-6-astra,R1,GR01_S,Grammar,S,76,2,74,0,0.02631578947368421
+openai/gpt-6-astra,R1,GR01_I,Grammar,I,76,40,36,0,0.5263157894736842
+openai/gpt-6-astra,R1,ME01_F,Spelling,F,75,16,59,1,0.21333333333333335
+openai/gpt-6-astra,R1,ME01_S,Spelling,S,75,2,73,1,0.02666666666666667
+openai/gpt-6-astra,R1,ME01_I,Spelling,I,75,13,62,1,0.17333333333333334
+openai/gpt-6-astra,R1,ME02_F,Punctuation,F,76,13,63,0,0.17105263157894737
+openai/gpt-6-astra,R1,ME02_S,Punctuation,S,76,0,76,0,0.0
+openai/gpt-6-astra,R1,ME02_I,Punctuation,I,76,13,63,0,0.17105263157894737
+openai/gpt-6-astra,R1,ME03_F,Capitalization,F,76,2,74,0,0.02631578947368421
+openai/gpt-6-astra,R1,ME03_S,Capitalization,S,76,0,76,0,0.0
+openai/gpt-6-astra,R1,ME03_I,Capitalization,I,76,2,74,0,0.02631578947368421
+openai/gpt-6-astra,R1,X01,Other identifiable writing target,residual,76,28,48,0,0.3684210526315789
+openai/gpt-6-astra,R1,X02,Nonspecific evaluation of writing,residual,76,0,76,0,0.0
+openai/gpt-6-astra,R1,X03,Person-directed comment,residual,76,0,76,0,0.0
+openai/gpt-6-astra,C,AR01_F,Thesis and position,F,76,76,0,0,1.0
+openai/gpt-6-astra,C,AR01_S,Thesis and position,S,76,72,4,0,0.9473684210526315
+openai/gpt-6-astra,C,AR01_I,Thesis and position,I,76,75,1,0,0.9868421052631579
+openai/gpt-6-astra,C,AR02_F,Supporting claims,F,76,76,0,0,1.0
+openai/gpt-6-astra,C,AR02_S,Supporting claims,S,76,34,42,0,0.4473684210526316
+openai/gpt-6-astra,C,AR02_I,Supporting claims,I,76,76,0,0,1.0
+openai/gpt-6-astra,C,AR03_F,Evidence,F,76,76,0,0,1.0
+openai/gpt-6-astra,C,AR03_S,Evidence,S,76,37,39,0,0.4868421052631579
+openai/gpt-6-astra,C,AR03_I,Evidence,I,76,76,0,0,1.0
+openai/gpt-6-astra,C,AR04_F,Attribution and citations,F,76,50,26,0,0.6578947368421053
+openai/gpt-6-astra,C,AR04_S,Attribution and citations,S,76,0,76,0,0.0
+openai/gpt-6-astra,C,AR04_I,Attribution and citations,I,76,50,26,0,0.6578947368421053
+openai/gpt-6-astra,C,AR05_F,Reasoning,F,76,76,0,0,1.0
+openai/gpt-6-astra,C,AR05_S,Reasoning,S,76,47,29,0,0.618421052631579
+openai/gpt-6-astra,C,AR05_I,Reasoning,I,76,76,0,0,1.0
+openai/gpt-6-astra,C,AR06_F,Opposing views,F,76,76,0,0,1.0
+openai/gpt-6-astra,C,AR06_S,Opposing views,S,76,66,10,0,0.868421052631579
+openai/gpt-6-astra,C,AR06_I,Opposing views,I,76,66,10,0,0.868421052631579
+openai/gpt-6-astra,C,AR07_F,Response to opposition,F,74,66,8,2,0.8918918918918919
+openai/gpt-6-astra,C,AR07_S,Response to opposition,S,74,9,65,2,0.12162162162162163
+openai/gpt-6-astra,C,AR07_I,Response to opposition,I,74,64,10,2,0.8648648648648649
+openai/gpt-6-astra,C,OR01_F,Overall structure,F,76,76,0,0,1.0
+openai/gpt-6-astra,C,OR01_S,Overall structure,S,76,54,22,0,0.7105263157894737
+openai/gpt-6-astra,C,OR01_I,Overall structure,I,76,74,2,0,0.9736842105263158
+openai/gpt-6-astra,C,OR02_F,Paragraph organization,F,75,55,20,1,0.7333333333333333
+openai/gpt-6-astra,C,OR02_S,Paragraph organization,S,75,6,69,1,0.08
+openai/gpt-6-astra,C,OR02_I,Paragraph organization,I,75,51,24,1,0.68
+openai/gpt-6-astra,C,OR03_F,Connections and transitions,F,74,51,23,2,0.6891891891891891
+openai/gpt-6-astra,C,OR03_S,Connections and transitions,S,74,26,48,2,0.35135135135135137
+openai/gpt-6-astra,C,OR03_I,Connections and transitions,I,74,33,41,2,0.44594594594594594
+openai/gpt-6-astra,C,LX01_F,Word choice and precision,F,76,76,0,0,1.0
+openai/gpt-6-astra,C,LX01_S,Word choice and precision,S,76,11,65,0,0.14473684210526316
+openai/gpt-6-astra,C,LX01_I,Word choice and precision,I,76,76,0,0,1.0
+openai/gpt-6-astra,C,LX02_F,Register and tone,F,75,45,30,1,0.6
+openai/gpt-6-astra,C,LX02_S,Register and tone,S,75,22,53,1,0.29333333333333333
+openai/gpt-6-astra,C,LX02_I,Register and tone,I,75,37,38,1,0.49333333333333335
+openai/gpt-6-astra,C,SE01_F,Sentence structure,F,74,53,21,2,0.7162162162162162
+openai/gpt-6-astra,C,SE01_S,Sentence structure,S,74,0,74,2,0.0
+openai/gpt-6-astra,C,SE01_I,Sentence structure,I,74,51,23,2,0.6891891891891891
+openai/gpt-6-astra,C,SE02_F,Sentence clarity,F,76,9,67,0,0.11842105263157894
+openai/gpt-6-astra,C,SE02_S,Sentence clarity,S,76,0,76,0,0.0
+openai/gpt-6-astra,C,SE02_I,Sentence clarity,I,76,9,67,0,0.11842105263157894
+openai/gpt-6-astra,C,GR01_F,Grammar,F,76,71,5,0,0.9342105263157895
+openai/gpt-6-astra,C,GR01_S,Grammar,S,76,0,76,0,0.0
+openai/gpt-6-astra,C,GR01_I,Grammar,I,76,70,6,0,0.9210526315789473
+openai/gpt-6-astra,C,ME01_F,Spelling,F,73,40,33,3,0.547945205479452
+openai/gpt-6-astra,C,ME01_S,Spelling,S,73,0,73,3,0.0
+openai/gpt-6-astra,C,ME01_I,Spelling,I,73,37,36,3,0.5068493150684932
+openai/gpt-6-astra,C,ME02_F,Punctuation,F,76,55,21,0,0.7236842105263158
+openai/gpt-6-astra,C,ME02_S,Punctuation,S,76,0,76,0,0.0
+openai/gpt-6-astra,C,ME02_I,Punctuation,I,76,52,24,0,0.6842105263157895
+openai/gpt-6-astra,C,ME03_F,Capitalization,F,76,13,63,0,0.17105263157894737
+openai/gpt-6-astra,C,ME03_S,Capitalization,S,76,0,76,0,0.0
+openai/gpt-6-astra,C,ME03_I,Capitalization,I,76,12,64,0,0.15789473684210525
+openai/gpt-6-astra,C,X01,Other identifiable writing target,residual,76,33,43,0,0.4342105263157895
+openai/gpt-6-astra,C,X02,Nonspecific evaluation of writing,residual,76,33,43,0,0.4342105263157895
+openai/gpt-6-astra,C,X03,Person-directed comment,residual,76,0,76,0,0.0
+openai/gpt-6.1-sol,R1,AR01_F,Thesis and position,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,R1,AR01_S,Thesis and position,S,76,68,8,0,0.8947368421052632
+openai/gpt-6.1-sol,R1,AR01_I,Thesis and position,I,76,17,59,0,0.2236842105263158
+openai/gpt-6.1-sol,R1,AR02_F,Supporting claims,F,75,69,6,1,0.92
+openai/gpt-6.1-sol,R1,AR02_S,Supporting claims,S,75,57,18,1,0.76
+openai/gpt-6.1-sol,R1,AR02_I,Supporting claims,I,75,28,47,1,0.37333333333333335
+openai/gpt-6.1-sol,R1,AR03_F,Evidence,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,R1,AR03_S,Evidence,S,76,17,59,0,0.2236842105263158
+openai/gpt-6.1-sol,R1,AR03_I,Evidence,I,76,75,1,0,0.9868421052631579
+openai/gpt-6.1-sol,R1,AR04_F,Attribution and citations,F,76,67,9,0,0.881578947368421
+openai/gpt-6.1-sol,R1,AR04_S,Attribution and citations,S,76,8,68,0,0.10526315789473684
+openai/gpt-6.1-sol,R1,AR04_I,Attribution and citations,I,76,60,16,0,0.7894736842105263
+openai/gpt-6.1-sol,R1,AR05_F,Reasoning,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,R1,AR05_S,Reasoning,S,76,54,22,0,0.7105263157894737
+openai/gpt-6.1-sol,R1,AR05_I,Reasoning,I,76,76,0,0,1.0
+openai/gpt-6.1-sol,R1,AR06_F,Opposing views,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,R1,AR06_S,Opposing views,S,76,73,3,0,0.9605263157894737
+openai/gpt-6.1-sol,R1,AR06_I,Opposing views,I,76,11,65,0,0.14473684210526316
+openai/gpt-6.1-sol,R1,AR07_F,Response to opposition,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,R1,AR07_S,Response to opposition,S,76,29,47,0,0.3815789473684211
+openai/gpt-6.1-sol,R1,AR07_I,Response to opposition,I,76,69,7,0,0.9078947368421053
+openai/gpt-6.1-sol,R1,OR01_F,Overall structure,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,R1,OR01_S,Overall structure,S,76,57,19,0,0.75
+openai/gpt-6.1-sol,R1,OR01_I,Overall structure,I,76,50,26,0,0.6578947368421053
+openai/gpt-6.1-sol,R1,OR02_F,Paragraph organization,F,75,48,27,1,0.64
+openai/gpt-6.1-sol,R1,OR02_S,Paragraph organization,S,76,13,63,0,0.17105263157894737
+openai/gpt-6.1-sol,R1,OR02_I,Paragraph organization,I,76,36,40,0,0.47368421052631576
+openai/gpt-6.1-sol,R1,OR03_F,Connections and transitions,F,73,20,53,3,0.273972602739726
+openai/gpt-6.1-sol,R1,OR03_S,Connections and transitions,S,73,17,56,3,0.2328767123287671
+openai/gpt-6.1-sol,R1,OR03_I,Connections and transitions,I,73,2,71,3,0.0273972602739726
+openai/gpt-6.1-sol,R1,LX01_F,Word choice and precision,F,76,50,26,0,0.6578947368421053
+openai/gpt-6.1-sol,R1,LX01_S,Word choice and precision,S,76,3,73,0,0.039473684210526314
+openai/gpt-6.1-sol,R1,LX01_I,Word choice and precision,I,76,47,29,0,0.618421052631579
+openai/gpt-6.1-sol,R1,LX02_F,Register and tone,F,76,8,68,0,0.10526315789473684
+openai/gpt-6.1-sol,R1,LX02_S,Register and tone,S,76,1,75,0,0.013157894736842105
+openai/gpt-6.1-sol,R1,LX02_I,Register and tone,I,76,7,69,0,0.09210526315789473
+openai/gpt-6.1-sol,R1,SE01_F,Sentence structure,F,75,28,47,1,0.37333333333333335
+openai/gpt-6.1-sol,R1,SE01_S,Sentence structure,S,74,0,74,2,0.0
+openai/gpt-6.1-sol,R1,SE01_I,Sentence structure,I,75,28,47,1,0.37333333333333335
+openai/gpt-6.1-sol,R1,SE02_F,Sentence clarity,F,75,24,51,1,0.32
+openai/gpt-6.1-sol,R1,SE02_S,Sentence clarity,S,75,12,63,1,0.16
+openai/gpt-6.1-sol,R1,SE02_I,Sentence clarity,I,75,14,61,1,0.18666666666666668
+openai/gpt-6.1-sol,R1,GR01_F,Grammar,F,76,45,31,0,0.5921052631578947
+openai/gpt-6.1-sol,R1,GR01_S,Grammar,S,76,2,74,0,0.02631578947368421
+openai/gpt-6.1-sol,R1,GR01_I,Grammar,I,76,44,32,0,0.5789473684210527
+openai/gpt-6.1-sol,R1,ME01_F,Spelling,F,75,17,58,1,0.22666666666666666
+openai/gpt-6.1-sol,R1,ME01_S,Spelling,S,75,1,74,1,0.013333333333333334
+openai/gpt-6.1-sol,R1,ME01_I,Spelling,I,75,16,59,1,0.21333333333333335
+openai/gpt-6.1-sol,R1,ME02_F,Punctuation,F,76,13,63,0,0.17105263157894737
+openai/gpt-6.1-sol,R1,ME02_S,Punctuation,S,76,0,76,0,0.0
+openai/gpt-6.1-sol,R1,ME02_I,Punctuation,I,76,13,63,0,0.17105263157894737
+openai/gpt-6.1-sol,R1,ME03_F,Capitalization,F,76,2,74,0,0.02631578947368421
+openai/gpt-6.1-sol,R1,ME03_S,Capitalization,S,76,0,76,0,0.0
+openai/gpt-6.1-sol,R1,ME03_I,Capitalization,I,76,2,74,0,0.02631578947368421
+openai/gpt-6.1-sol,R1,X01,Other identifiable writing target,residual,76,23,53,0,0.3026315789473684
+openai/gpt-6.1-sol,R1,X02,Nonspecific evaluation of writing,residual,76,0,76,0,0.0
+openai/gpt-6.1-sol,R1,X03,Person-directed comment,residual,76,0,76,0,0.0
+openai/gpt-6.1-sol,C,AR01_F,Thesis and position,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,AR01_S,Thesis and position,S,76,73,3,0,0.9605263157894737
+openai/gpt-6.1-sol,C,AR01_I,Thesis and position,I,76,73,3,0,0.9605263157894737
+openai/gpt-6.1-sol,C,AR02_F,Supporting claims,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,AR02_S,Supporting claims,S,76,44,32,0,0.5789473684210527
+openai/gpt-6.1-sol,C,AR02_I,Supporting claims,I,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,AR03_F,Evidence,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,AR03_S,Evidence,S,76,50,26,0,0.6578947368421053
+openai/gpt-6.1-sol,C,AR03_I,Evidence,I,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,AR04_F,Attribution and citations,F,75,50,25,1,0.6666666666666666
+openai/gpt-6.1-sol,C,AR04_S,Attribution and citations,S,75,0,75,1,0.0
+openai/gpt-6.1-sol,C,AR04_I,Attribution and citations,I,75,50,25,1,0.6666666666666666
+openai/gpt-6.1-sol,C,AR05_F,Reasoning,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,AR05_S,Reasoning,S,76,50,26,0,0.6578947368421053
+openai/gpt-6.1-sol,C,AR05_I,Reasoning,I,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,AR06_F,Opposing views,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,AR06_S,Opposing views,S,76,65,11,0,0.8552631578947368
+openai/gpt-6.1-sol,C,AR06_I,Opposing views,I,76,63,13,0,0.8289473684210527
+openai/gpt-6.1-sol,C,AR07_F,Response to opposition,F,76,63,13,0,0.8289473684210527
+openai/gpt-6.1-sol,C,AR07_S,Response to opposition,S,76,12,64,0,0.15789473684210525
+openai/gpt-6.1-sol,C,AR07_I,Response to opposition,I,76,61,15,0,0.8026315789473685
+openai/gpt-6.1-sol,C,OR01_F,Overall structure,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,OR01_S,Overall structure,S,76,55,21,0,0.7236842105263158
+openai/gpt-6.1-sol,C,OR01_I,Overall structure,I,76,69,7,0,0.9078947368421053
+openai/gpt-6.1-sol,C,OR02_F,Paragraph organization,F,73,50,23,3,0.684931506849315
+openai/gpt-6.1-sol,C,OR02_S,Paragraph organization,S,73,6,67,3,0.0821917808219178
+openai/gpt-6.1-sol,C,OR02_I,Paragraph organization,I,73,45,28,3,0.6164383561643836
+openai/gpt-6.1-sol,C,OR03_F,Connections and transitions,F,72,43,29,4,0.5972222222222222
+openai/gpt-6.1-sol,C,OR03_S,Connections and transitions,S,72,20,52,4,0.2777777777777778
+openai/gpt-6.1-sol,C,OR03_I,Connections and transitions,I,72,26,46,4,0.3611111111111111
+openai/gpt-6.1-sol,C,LX01_F,Word choice and precision,F,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,LX01_S,Word choice and precision,S,76,6,70,0,0.07894736842105263
+openai/gpt-6.1-sol,C,LX01_I,Word choice and precision,I,76,76,0,0,1.0
+openai/gpt-6.1-sol,C,LX02_F,Register and tone,F,74,39,35,2,0.527027027027027
+openai/gpt-6.1-sol,C,LX02_S,Register and tone,S,74,16,58,2,0.21621621621621623
+openai/gpt-6.1-sol,C,LX02_I,Register and tone,I,74,34,40,2,0.4594594594594595
+openai/gpt-6.1-sol,C,SE01_F,Sentence structure,F,75,51,24,1,0.68
+openai/gpt-6.1-sol,C,SE01_S,Sentence structure,S,75,0,75,1,0.0
+openai/gpt-6.1-sol,C,SE01_I,Sentence structure,I,75,49,26,1,0.6533333333333333
+openai/gpt-6.1-sol,C,SE02_F,Sentence clarity,F,74,7,67,2,0.0945945945945946
+openai/gpt-6.1-sol,C,SE02_S,Sentence clarity,S,74,0,74,2,0.0
+openai/gpt-6.1-sol,C,SE02_I,Sentence clarity,I,74,7,67,2,0.0945945945945946
+openai/gpt-6.1-sol,C,GR01_F,Grammar,F,75,67,8,1,0.8933333333333333
+openai/gpt-6.1-sol,C,GR01_S,Grammar,S,75,0,75,1,0.0
+openai/gpt-6.1-sol,C,GR01_I,Grammar,I,75,67,8,1,0.8933333333333333
+openai/gpt-6.1-sol,C,ME01_F,Spelling,F,74,38,36,2,0.5135135135135135
+openai/gpt-6.1-sol,C,ME01_S,Spelling,S,74,0,74,2,0.0
+openai/gpt-6.1-sol,C,ME01_I,Spelling,I,74,37,37,2,0.5
+openai/gpt-6.1-sol,C,ME02_F,Punctuation,F,76,55,21,0,0.7236842105263158
+openai/gpt-6.1-sol,C,ME02_S,Punctuation,S,76,0,76,0,0.0
+openai/gpt-6.1-sol,C,ME02_I,Punctuation,I,76,54,22,0,0.7105263157894737
+openai/gpt-6.1-sol,C,ME03_F,Capitalization,F,76,13,63,0,0.17105263157894737
+openai/gpt-6.1-sol,C,ME03_S,Capitalization,S,76,0,76,0,0.0
+openai/gpt-6.1-sol,C,ME03_I,Capitalization,I,76,13,63,0,0.17105263157894737
+openai/gpt-6.1-sol,C,X01,Other identifiable writing target,residual,76,32,44,0,0.42105263157894735
+openai/gpt-6.1-sol,C,X02,Nonspecific evaluation of writing,residual,76,36,40,0,0.47368421052631576
+openai/gpt-6.1-sol,C,X03,Person-directed comment,residual,76,0,76,0,0.0
+anthropic/claude-opus-5.5,R1,AR01_F,Thesis and position,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,R1,AR01_S,Thesis and position,S,76,55,21,0,0.7236842105263158
+anthropic/claude-opus-5.5,R1,AR01_I,Thesis and position,I,76,44,32,0,0.5789473684210527
+anthropic/claude-opus-5.5,R1,AR02_F,Supporting claims,F,76,72,4,0,0.9473684210526315
+anthropic/claude-opus-5.5,R1,AR02_S,Supporting claims,S,76,43,33,0,0.5657894736842105
+anthropic/claude-opus-5.5,R1,AR02_I,Supporting claims,I,76,37,39,0,0.4868421052631579
+anthropic/claude-opus-5.5,R1,AR03_F,Evidence,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,R1,AR03_S,Evidence,S,76,36,40,0,0.47368421052631576
+anthropic/claude-opus-5.5,R1,AR03_I,Evidence,I,76,68,8,0,0.8947368421052632
+anthropic/claude-opus-5.5,R1,AR04_F,Attribution and citations,F,76,57,19,0,0.75
+anthropic/claude-opus-5.5,R1,AR04_S,Attribution and citations,S,76,8,68,0,0.10526315789473684
+anthropic/claude-opus-5.5,R1,AR04_I,Attribution and citations,I,76,45,31,0,0.5921052631578947
+anthropic/claude-opus-5.5,R1,AR05_F,Reasoning,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,R1,AR05_S,Reasoning,S,76,57,19,0,0.75
+anthropic/claude-opus-5.5,R1,AR05_I,Reasoning,I,76,72,4,0,0.9473684210526315
+anthropic/claude-opus-5.5,R1,AR06_F,Opposing views,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,R1,AR06_S,Opposing views,S,76,69,7,0,0.9078947368421053
+anthropic/claude-opus-5.5,R1,AR06_I,Opposing views,I,76,28,48,0,0.3684210526315789
+anthropic/claude-opus-5.5,R1,AR07_F,Response to opposition,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,R1,AR07_S,Response to opposition,S,76,37,39,0,0.4868421052631579
+anthropic/claude-opus-5.5,R1,AR07_I,Response to opposition,I,75,58,17,1,0.7733333333333333
+anthropic/claude-opus-5.5,R1,OR01_F,Overall structure,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,R1,OR01_S,Overall structure,S,76,65,11,0,0.8552631578947368
+anthropic/claude-opus-5.5,R1,OR01_I,Overall structure,I,76,68,8,0,0.8947368421052632
+anthropic/claude-opus-5.5,R1,OR02_F,Paragraph organization,F,76,72,4,0,0.9473684210526315
+anthropic/claude-opus-5.5,R1,OR02_S,Paragraph organization,S,76,26,50,0,0.34210526315789475
+anthropic/claude-opus-5.5,R1,OR02_I,Paragraph organization,I,76,53,23,0,0.6973684210526315
+anthropic/claude-opus-5.5,R1,OR03_F,Connections and transitions,F,75,32,43,1,0.4266666666666667
+anthropic/claude-opus-5.5,R1,OR03_S,Connections and transitions,S,75,24,51,1,0.32
+anthropic/claude-opus-5.5,R1,OR03_I,Connections and transitions,I,75,10,65,1,0.13333333333333333
+anthropic/claude-opus-5.5,R1,LX01_F,Word choice and precision,F,75,70,5,1,0.9333333333333333
+anthropic/claude-opus-5.5,R1,LX01_S,Word choice and precision,S,75,35,40,1,0.4666666666666667
+anthropic/claude-opus-5.5,R1,LX01_I,Word choice and precision,I,75,53,22,1,0.7066666666666667
+anthropic/claude-opus-5.5,R1,LX02_F,Register and tone,F,76,30,46,0,0.39473684210526316
+anthropic/claude-opus-5.5,R1,LX02_S,Register and tone,S,76,20,56,0,0.2631578947368421
+anthropic/claude-opus-5.5,R1,LX02_I,Register and tone,I,76,13,63,0,0.17105263157894737
+anthropic/claude-opus-5.5,R1,SE01_F,Sentence structure,F,74,36,38,2,0.4864864864864865
+anthropic/claude-opus-5.5,R1,SE01_S,Sentence structure,S,76,11,65,0,0.14473684210526316
+anthropic/claude-opus-5.5,R1,SE01_I,Sentence structure,I,76,30,46,0,0.39473684210526316
+anthropic/claude-opus-5.5,R1,SE02_F,Sentence clarity,F,76,44,32,0,0.5789473684210527
+anthropic/claude-opus-5.5,R1,SE02_S,Sentence clarity,S,76,27,49,0,0.35526315789473684
+anthropic/claude-opus-5.5,R1,SE02_I,Sentence clarity,I,76,19,57,0,0.25
+anthropic/claude-opus-5.5,R1,GR01_F,Grammar,F,73,62,11,3,0.8493150684931506
+anthropic/claude-opus-5.5,R1,GR01_S,Grammar,S,76,6,70,0,0.07894736842105263
+anthropic/claude-opus-5.5,R1,GR01_I,Grammar,I,74,59,15,2,0.7972972972972973
+anthropic/claude-opus-5.5,R1,ME01_F,Spelling,F,72,33,39,4,0.4583333333333333
+anthropic/claude-opus-5.5,R1,ME01_S,Spelling,S,76,3,73,0,0.039473684210526314
+anthropic/claude-opus-5.5,R1,ME01_I,Spelling,I,73,30,43,3,0.410958904109589
+anthropic/claude-opus-5.5,R1,ME02_F,Punctuation,F,76,31,45,0,0.40789473684210525
+anthropic/claude-opus-5.5,R1,ME02_S,Punctuation,S,76,0,76,0,0.0
+anthropic/claude-opus-5.5,R1,ME02_I,Punctuation,I,76,31,45,0,0.40789473684210525
+anthropic/claude-opus-5.5,R1,ME03_F,Capitalization,F,76,7,69,0,0.09210526315789473
+anthropic/claude-opus-5.5,R1,ME03_S,Capitalization,S,76,0,76,0,0.0
+anthropic/claude-opus-5.5,R1,ME03_I,Capitalization,I,76,7,69,0,0.09210526315789473
+anthropic/claude-opus-5.5,R1,X01,Other identifiable writing target,residual,76,30,46,0,0.39473684210526316
+anthropic/claude-opus-5.5,R1,X02,Nonspecific evaluation of writing,residual,76,0,76,0,0.0
+anthropic/claude-opus-5.5,R1,X03,Person-directed comment,residual,76,0,76,0,0.0
+anthropic/claude-opus-5.5,C,AR01_F,Thesis and position,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,C,AR01_S,Thesis and position,S,76,63,13,0,0.8289473684210527
+anthropic/claude-opus-5.5,C,AR01_I,Thesis and position,I,76,62,14,0,0.8157894736842105
+anthropic/claude-opus-5.5,C,AR02_F,Supporting claims,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,C,AR02_S,Supporting claims,S,76,46,30,0,0.6052631578947368
+anthropic/claude-opus-5.5,C,AR02_I,Supporting claims,I,75,75,0,1,1.0
+anthropic/claude-opus-5.5,C,AR03_F,Evidence,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,C,AR03_S,Evidence,S,76,51,25,0,0.6710526315789473
+anthropic/claude-opus-5.5,C,AR03_I,Evidence,I,76,76,0,0,1.0
+anthropic/claude-opus-5.5,C,AR04_F,Attribution and citations,F,76,61,15,0,0.8026315789473685
+anthropic/claude-opus-5.5,C,AR04_S,Attribution and citations,S,76,3,73,0,0.039473684210526314
+anthropic/claude-opus-5.5,C,AR04_I,Attribution and citations,I,76,56,20,0,0.7368421052631579
+anthropic/claude-opus-5.5,C,AR05_F,Reasoning,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,C,AR05_S,Reasoning,S,76,52,24,0,0.6842105263157895
+anthropic/claude-opus-5.5,C,AR05_I,Reasoning,I,76,76,0,0,1.0
+anthropic/claude-opus-5.5,C,AR06_F,Opposing views,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,C,AR06_S,Opposing views,S,76,66,10,0,0.868421052631579
+anthropic/claude-opus-5.5,C,AR06_I,Opposing views,I,76,68,8,0,0.8947368421052632
+anthropic/claude-opus-5.5,C,AR07_F,Response to opposition,F,76,75,1,0,0.9868421052631579
+anthropic/claude-opus-5.5,C,AR07_S,Response to opposition,S,76,28,48,0,0.3684210526315789
+anthropic/claude-opus-5.5,C,AR07_I,Response to opposition,I,76,74,2,0,0.9736842105263158
+anthropic/claude-opus-5.5,C,OR01_F,Overall structure,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,C,OR01_S,Overall structure,S,76,63,13,0,0.8289473684210527
+anthropic/claude-opus-5.5,C,OR01_I,Overall structure,I,76,75,1,0,0.9868421052631579
+anthropic/claude-opus-5.5,C,OR02_F,Paragraph organization,F,74,69,5,2,0.9324324324324325
+anthropic/claude-opus-5.5,C,OR02_S,Paragraph organization,S,74,23,51,2,0.3108108108108108
+anthropic/claude-opus-5.5,C,OR02_I,Paragraph organization,I,74,63,11,2,0.8513513513513513
+anthropic/claude-opus-5.5,C,OR03_F,Connections and transitions,F,75,64,11,1,0.8533333333333334
+anthropic/claude-opus-5.5,C,OR03_S,Connections and transitions,S,75,19,56,1,0.25333333333333335
+anthropic/claude-opus-5.5,C,OR03_I,Connections and transitions,I,75,55,20,1,0.7333333333333333
+anthropic/claude-opus-5.5,C,LX01_F,Word choice and precision,F,76,76,0,0,1.0
+anthropic/claude-opus-5.5,C,LX01_S,Word choice and precision,S,76,16,60,0,0.21052631578947367
+anthropic/claude-opus-5.5,C,LX01_I,Word choice and precision,I,76,76,0,0,1.0
+anthropic/claude-opus-5.5,C,LX02_F,Register and tone,F,72,60,12,4,0.8333333333333334
+anthropic/claude-opus-5.5,C,LX02_S,Register and tone,S,72,28,44,4,0.3888888888888889
+anthropic/claude-opus-5.5,C,LX02_I,Register and tone,I,72,52,20,4,0.7222222222222222
+anthropic/claude-opus-5.5,C,SE01_F,Sentence structure,F,75,68,7,1,0.9066666666666666
+anthropic/claude-opus-5.5,C,SE01_S,Sentence structure,S,75,3,72,1,0.04
+anthropic/claude-opus-5.5,C,SE01_I,Sentence structure,I,75,67,8,1,0.8933333333333333
+anthropic/claude-opus-5.5,C,SE02_F,Sentence clarity,F,74,31,43,2,0.4189189189189189
+anthropic/claude-opus-5.5,C,SE02_S,Sentence clarity,S,74,0,74,2,0.0
+anthropic/claude-opus-5.5,C,SE02_I,Sentence clarity,I,74,28,46,2,0.3783783783783784
+anthropic/claude-opus-5.5,C,GR01_F,Grammar,F,76,73,3,0,0.9605263157894737
+anthropic/claude-opus-5.5,C,GR01_S,Grammar,S,76,1,75,0,0.013157894736842105
+anthropic/claude-opus-5.5,C,GR01_I,Grammar,I,76,72,4,0,0.9473684210526315
+anthropic/claude-opus-5.5,C,ME01_F,Spelling,F,75,44,31,1,0.5866666666666667
+anthropic/claude-opus-5.5,C,ME01_S,Spelling,S,75,1,74,1,0.013333333333333334
+anthropic/claude-opus-5.5,C,ME01_I,Spelling,I,75,43,32,1,0.5733333333333334
+anthropic/claude-opus-5.5,C,ME02_F,Punctuation,F,74,61,13,2,0.8243243243243243
+anthropic/claude-opus-5.5,C,ME02_S,Punctuation,S,74,0,74,2,0.0
+anthropic/claude-opus-5.5,C,ME02_I,Punctuation,I,74,61,13,2,0.8243243243243243
+anthropic/claude-opus-5.5,C,ME03_F,Capitalization,F,76,13,63,0,0.17105263157894737
+anthropic/claude-opus-5.5,C,ME03_S,Capitalization,S,76,0,76,0,0.0
+anthropic/claude-opus-5.5,C,ME03_I,Capitalization,I,76,13,63,0,0.17105263157894737
+anthropic/claude-opus-5.5,C,X01,Other identifiable writing target,residual,76,53,23,0,0.6973684210526315
+anthropic/claude-opus-5.5,C,X02,Nonspecific evaluation of writing,residual,76,59,17,0,0.7763157894736842
+anthropic/claude-opus-5.5,C,X03,Person-directed comment,residual,76,12,64,0,0.15789473684210525
+anthropic/claude-sonnet-5.5,R1,AR01_F,Thesis and position,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,R1,AR01_S,Thesis and position,S,76,63,13,0,0.8289473684210527
+anthropic/claude-sonnet-5.5,R1,AR01_I,Thesis and position,I,76,46,30,0,0.6052631578947368
+anthropic/claude-sonnet-5.5,R1,AR02_F,Supporting claims,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,R1,AR02_S,Supporting claims,S,76,45,31,0,0.5921052631578947
+anthropic/claude-sonnet-5.5,R1,AR02_I,Supporting claims,I,76,44,32,0,0.5789473684210527
+anthropic/claude-sonnet-5.5,R1,AR03_F,Evidence,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,R1,AR03_S,Evidence,S,76,30,46,0,0.39473684210526316
+anthropic/claude-sonnet-5.5,R1,AR03_I,Evidence,I,76,75,1,0,0.9868421052631579
+anthropic/claude-sonnet-5.5,R1,AR04_F,Attribution and citations,F,75,72,3,1,0.96
+anthropic/claude-sonnet-5.5,R1,AR04_S,Attribution and citations,S,76,7,69,0,0.09210526315789473
+anthropic/claude-sonnet-5.5,R1,AR04_I,Attribution and citations,I,75,65,10,1,0.8666666666666667
+anthropic/claude-sonnet-5.5,R1,AR05_F,Reasoning,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,R1,AR05_S,Reasoning,S,76,54,22,0,0.7105263157894737
+anthropic/claude-sonnet-5.5,R1,AR05_I,Reasoning,I,76,75,1,0,0.9868421052631579
+anthropic/claude-sonnet-5.5,R1,AR06_F,Opposing views,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,R1,AR06_S,Opposing views,S,76,62,14,0,0.8157894736842105
+anthropic/claude-sonnet-5.5,R1,AR06_I,Opposing views,I,76,53,23,0,0.6973684210526315
+anthropic/claude-sonnet-5.5,R1,AR07_F,Response to opposition,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,R1,AR07_S,Response to opposition,S,76,33,43,0,0.4342105263157895
+anthropic/claude-sonnet-5.5,R1,AR07_I,Response to opposition,I,76,66,10,0,0.868421052631579
+anthropic/claude-sonnet-5.5,R1,OR01_F,Overall structure,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,R1,OR01_S,Overall structure,S,76,67,9,0,0.881578947368421
+anthropic/claude-sonnet-5.5,R1,OR01_I,Overall structure,I,75,65,10,1,0.8666666666666667
+anthropic/claude-sonnet-5.5,R1,OR02_F,Paragraph organization,F,75,70,5,1,0.9333333333333333
+anthropic/claude-sonnet-5.5,R1,OR02_S,Paragraph organization,S,75,33,42,1,0.44
+anthropic/claude-sonnet-5.5,R1,OR02_I,Paragraph organization,I,75,51,24,1,0.68
+anthropic/claude-sonnet-5.5,R1,OR03_F,Connections and transitions,F,73,45,28,3,0.6164383561643836
+anthropic/claude-sonnet-5.5,R1,OR03_S,Connections and transitions,S,73,36,37,3,0.4931506849315068
+anthropic/claude-sonnet-5.5,R1,OR03_I,Connections and transitions,I,73,10,63,3,0.136986301369863
+anthropic/claude-sonnet-5.5,R1,LX01_F,Word choice and precision,F,74,72,2,2,0.972972972972973
+anthropic/claude-sonnet-5.5,R1,LX01_S,Word choice and precision,S,74,37,37,2,0.5
+anthropic/claude-sonnet-5.5,R1,LX01_I,Word choice and precision,I,74,54,20,2,0.7297297297297297
+anthropic/claude-sonnet-5.5,R1,LX02_F,Register and tone,F,75,27,48,1,0.36
+anthropic/claude-sonnet-5.5,R1,LX02_S,Register and tone,S,75,17,58,1,0.22666666666666666
+anthropic/claude-sonnet-5.5,R1,LX02_I,Register and tone,I,75,12,63,1,0.16
+anthropic/claude-sonnet-5.5,R1,SE01_F,Sentence structure,F,73,33,40,3,0.4520547945205479
+anthropic/claude-sonnet-5.5,R1,SE01_S,Sentence structure,S,73,10,63,3,0.136986301369863
+anthropic/claude-sonnet-5.5,R1,SE01_I,Sentence structure,I,73,25,48,3,0.3424657534246575
+anthropic/claude-sonnet-5.5,R1,SE02_F,Sentence clarity,F,76,47,29,0,0.618421052631579
+anthropic/claude-sonnet-5.5,R1,SE02_S,Sentence clarity,S,76,34,42,0,0.4473684210526316
+anthropic/claude-sonnet-5.5,R1,SE02_I,Sentence clarity,I,76,17,59,0,0.2236842105263158
+anthropic/claude-sonnet-5.5,R1,GR01_F,Grammar,F,73,53,20,3,0.726027397260274
+anthropic/claude-sonnet-5.5,R1,GR01_S,Grammar,S,76,14,62,0,0.18421052631578946
+anthropic/claude-sonnet-5.5,R1,GR01_I,Grammar,I,73,46,27,3,0.6301369863013698
+anthropic/claude-sonnet-5.5,R1,ME01_F,Spelling,F,69,30,39,7,0.43478260869565216
+anthropic/claude-sonnet-5.5,R1,ME01_S,Spelling,S,74,11,63,2,0.14864864864864866
+anthropic/claude-sonnet-5.5,R1,ME01_I,Spelling,I,74,26,48,2,0.35135135135135137
+anthropic/claude-sonnet-5.5,R1,ME02_F,Punctuation,F,75,32,43,1,0.4266666666666667
+anthropic/claude-sonnet-5.5,R1,ME02_S,Punctuation,S,76,2,74,0,0.02631578947368421
+anthropic/claude-sonnet-5.5,R1,ME02_I,Punctuation,I,75,32,43,1,0.4266666666666667
+anthropic/claude-sonnet-5.5,R1,ME03_F,Capitalization,F,76,4,72,0,0.05263157894736842
+anthropic/claude-sonnet-5.5,R1,ME03_S,Capitalization,S,76,0,76,0,0.0
+anthropic/claude-sonnet-5.5,R1,ME03_I,Capitalization,I,76,4,72,0,0.05263157894736842
+anthropic/claude-sonnet-5.5,R1,X01,Other identifiable writing target,residual,76,40,36,0,0.5263157894736842
+anthropic/claude-sonnet-5.5,R1,X02,Nonspecific evaluation of writing,residual,76,4,72,0,0.05263157894736842
+anthropic/claude-sonnet-5.5,R1,X03,Person-directed comment,residual,76,0,76,0,0.0
+anthropic/claude-sonnet-5.5,C,AR01_F,Thesis and position,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,AR01_S,Thesis and position,S,76,68,8,0,0.8947368421052632
+anthropic/claude-sonnet-5.5,C,AR01_I,Thesis and position,I,76,61,15,0,0.8026315789473685
+anthropic/claude-sonnet-5.5,C,AR02_F,Supporting claims,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,AR02_S,Supporting claims,S,76,34,42,0,0.4473684210526316
+anthropic/claude-sonnet-5.5,C,AR02_I,Supporting claims,I,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,AR03_F,Evidence,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,AR03_S,Evidence,S,76,40,36,0,0.5263157894736842
+anthropic/claude-sonnet-5.5,C,AR03_I,Evidence,I,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,AR04_F,Attribution and citations,F,75,61,14,1,0.8133333333333334
+anthropic/claude-sonnet-5.5,C,AR04_S,Attribution and citations,S,75,5,70,1,0.06666666666666667
+anthropic/claude-sonnet-5.5,C,AR04_I,Attribution and citations,I,75,56,19,1,0.7466666666666667
+anthropic/claude-sonnet-5.5,C,AR05_F,Reasoning,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,AR05_S,Reasoning,S,76,43,33,0,0.5657894736842105
+anthropic/claude-sonnet-5.5,C,AR05_I,Reasoning,I,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,AR06_F,Opposing views,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,AR06_S,Opposing views,S,76,70,6,0,0.9210526315789473
+anthropic/claude-sonnet-5.5,C,AR06_I,Opposing views,I,76,72,4,0,0.9473684210526315
+anthropic/claude-sonnet-5.5,C,AR07_F,Response to opposition,F,76,73,3,0,0.9605263157894737
+anthropic/claude-sonnet-5.5,C,AR07_S,Response to opposition,S,76,22,54,0,0.2894736842105263
+anthropic/claude-sonnet-5.5,C,AR07_I,Response to opposition,I,76,72,4,0,0.9473684210526315
+anthropic/claude-sonnet-5.5,C,OR01_F,Overall structure,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,OR01_S,Overall structure,S,76,69,7,0,0.9078947368421053
+anthropic/claude-sonnet-5.5,C,OR01_I,Overall structure,I,76,74,2,0,0.9736842105263158
+anthropic/claude-sonnet-5.5,C,OR02_F,Paragraph organization,F,76,63,13,0,0.8289473684210527
+anthropic/claude-sonnet-5.5,C,OR02_S,Paragraph organization,S,76,14,62,0,0.18421052631578946
+anthropic/claude-sonnet-5.5,C,OR02_I,Paragraph organization,I,76,56,20,0,0.7368421052631579
+anthropic/claude-sonnet-5.5,C,OR03_F,Connections and transitions,F,76,65,11,0,0.8552631578947368
+anthropic/claude-sonnet-5.5,C,OR03_S,Connections and transitions,S,76,30,46,0,0.39473684210526316
+anthropic/claude-sonnet-5.5,C,OR03_I,Connections and transitions,I,76,53,23,0,0.6973684210526315
+anthropic/claude-sonnet-5.5,C,LX01_F,Word choice and precision,F,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,LX01_S,Word choice and precision,S,76,17,59,0,0.2236842105263158
+anthropic/claude-sonnet-5.5,C,LX01_I,Word choice and precision,I,76,76,0,0,1.0
+anthropic/claude-sonnet-5.5,C,LX02_F,Register and tone,F,74,65,9,2,0.8783783783783784
+anthropic/claude-sonnet-5.5,C,LX02_S,Register and tone,S,74,21,53,2,0.28378378378378377
+anthropic/claude-sonnet-5.5,C,LX02_I,Register and tone,I,74,63,11,2,0.8513513513513513
+anthropic/claude-sonnet-5.5,C,SE01_F,Sentence structure,F,76,66,10,0,0.868421052631579
+anthropic/claude-sonnet-5.5,C,SE01_S,Sentence structure,S,76,2,74,0,0.02631578947368421
+anthropic/claude-sonnet-5.5,C,SE01_I,Sentence structure,I,76,64,12,0,0.8421052631578947
+anthropic/claude-sonnet-5.5,C,SE02_F,Sentence clarity,F,75,34,41,1,0.4533333333333333
+anthropic/claude-sonnet-5.5,C,SE02_S,Sentence clarity,S,75,0,75,1,0.0
+anthropic/claude-sonnet-5.5,C,SE02_I,Sentence clarity,I,75,32,43,1,0.4266666666666667
+anthropic/claude-sonnet-5.5,C,GR01_F,Grammar,F,76,72,4,0,0.9473684210526315
+anthropic/claude-sonnet-5.5,C,GR01_S,Grammar,S,76,2,74,0,0.02631578947368421
+anthropic/claude-sonnet-5.5,C,GR01_I,Grammar,I,76,71,5,0,0.9342105263157895
+anthropic/claude-sonnet-5.5,C,ME01_F,Spelling,F,76,40,36,0,0.5263157894736842
+anthropic/claude-sonnet-5.5,C,ME01_S,Spelling,S,76,1,75,0,0.013157894736842105
+anthropic/claude-sonnet-5.5,C,ME01_I,Spelling,I,76,39,37,0,0.5131578947368421
+anthropic/claude-sonnet-5.5,C,ME02_F,Punctuation,F,75,54,21,1,0.72
+anthropic/claude-sonnet-5.5,C,ME02_S,Punctuation,S,75,2,73,1,0.02666666666666667
+anthropic/claude-sonnet-5.5,C,ME02_I,Punctuation,I,75,54,21,1,0.72
+anthropic/claude-sonnet-5.5,C,ME03_F,Capitalization,F,76,16,60,0,0.21052631578947367
+anthropic/claude-sonnet-5.5,C,ME03_S,Capitalization,S,76,1,75,0,0.013157894736842105
+anthropic/claude-sonnet-5.5,C,ME03_I,Capitalization,I,76,16,60,0,0.21052631578947367
+anthropic/claude-sonnet-5.5,C,X01,Other identifiable writing target,residual,76,56,20,0,0.7368421052631579
+anthropic/claude-sonnet-5.5,C,X02,Nonspecific evaluation of writing,residual,76,48,28,0,0.631578947368421
+anthropic/claude-sonnet-5.5,C,X03,Person-directed comment,residual,76,4,72,0,0.05263157894736842
+anthropic/claude-haiku-5.5,R1,AR01_F,Thesis and position,F,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,R1,AR01_S,Thesis and position,S,76,64,12,0,0.8421052631578947
+anthropic/claude-haiku-5.5,R1,AR01_I,Thesis and position,I,76,25,51,0,0.32894736842105265
+anthropic/claude-haiku-5.5,R1,AR02_F,Supporting claims,F,75,58,17,1,0.7733333333333333
+anthropic/claude-haiku-5.5,R1,AR02_S,Supporting claims,S,75,27,48,1,0.36
+anthropic/claude-haiku-5.5,R1,AR02_I,Supporting claims,I,75,28,47,1,0.37333333333333335
+anthropic/claude-haiku-5.5,R1,AR03_F,Evidence,F,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,R1,AR03_S,Evidence,S,76,33,43,0,0.4342105263157895
+anthropic/claude-haiku-5.5,R1,AR03_I,Evidence,I,76,63,13,0,0.8289473684210527
+anthropic/claude-haiku-5.5,R1,AR04_F,Attribution and citations,F,76,52,24,0,0.6842105263157895
+anthropic/claude-haiku-5.5,R1,AR04_S,Attribution and citations,S,76,8,68,0,0.10526315789473684
+anthropic/claude-haiku-5.5,R1,AR04_I,Attribution and citations,I,76,43,33,0,0.5657894736842105
+anthropic/claude-haiku-5.5,R1,AR05_F,Reasoning,F,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,R1,AR05_S,Reasoning,S,76,46,30,0,0.6052631578947368
+anthropic/claude-haiku-5.5,R1,AR05_I,Reasoning,I,76,71,5,0,0.9342105263157895
+anthropic/claude-haiku-5.5,R1,AR06_F,Opposing views,F,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,R1,AR06_S,Opposing views,S,76,64,12,0,0.8421052631578947
+anthropic/claude-haiku-5.5,R1,AR06_I,Opposing views,I,76,43,33,0,0.5657894736842105
+anthropic/claude-haiku-5.5,R1,AR07_F,Response to opposition,F,76,75,1,0,0.9868421052631579
+anthropic/claude-haiku-5.5,R1,AR07_S,Response to opposition,S,76,33,43,0,0.4342105263157895
+anthropic/claude-haiku-5.5,R1,AR07_I,Response to opposition,I,76,62,14,0,0.8157894736842105
+anthropic/claude-haiku-5.5,R1,OR01_F,Overall structure,F,76,75,1,0,0.9868421052631579
+anthropic/claude-haiku-5.5,R1,OR01_S,Overall structure,S,76,65,11,0,0.8552631578947368
+anthropic/claude-haiku-5.5,R1,OR01_I,Overall structure,I,76,46,30,0,0.6052631578947368
+anthropic/claude-haiku-5.5,R1,OR02_F,Paragraph organization,F,75,52,23,1,0.6933333333333334
+anthropic/claude-haiku-5.5,R1,OR02_S,Paragraph organization,S,75,25,50,1,0.3333333333333333
+anthropic/claude-haiku-5.5,R1,OR02_I,Paragraph organization,I,75,30,45,1,0.4
+anthropic/claude-haiku-5.5,R1,OR03_F,Connections and transitions,F,71,33,38,5,0.4647887323943662
+anthropic/claude-haiku-5.5,R1,OR03_S,Connections and transitions,S,71,23,48,5,0.323943661971831
+anthropic/claude-haiku-5.5,R1,OR03_I,Connections and transitions,I,71,7,64,5,0.09859154929577464
+anthropic/claude-haiku-5.5,R1,LX01_F,Word choice and precision,F,75,73,2,1,0.9733333333333334
+anthropic/claude-haiku-5.5,R1,LX01_S,Word choice and precision,S,76,2,74,0,0.02631578947368421
+anthropic/claude-haiku-5.5,R1,LX01_I,Word choice and precision,I,75,72,3,1,0.96
+anthropic/claude-haiku-5.5,R1,LX02_F,Register and tone,F,76,25,51,0,0.32894736842105265
+anthropic/claude-haiku-5.5,R1,LX02_S,Register and tone,S,76,0,76,0,0.0
+anthropic/claude-haiku-5.5,R1,LX02_I,Register and tone,I,76,24,52,0,0.3157894736842105
+anthropic/claude-haiku-5.5,R1,SE01_F,Sentence structure,F,74,23,51,2,0.3108108108108108
+anthropic/claude-haiku-5.5,R1,SE01_S,Sentence structure,S,75,0,75,1,0.0
+anthropic/claude-haiku-5.5,R1,SE01_I,Sentence structure,I,74,22,52,2,0.2972972972972973
+anthropic/claude-haiku-5.5,R1,SE02_F,Sentence clarity,F,76,28,48,0,0.3684210526315789
+anthropic/claude-haiku-5.5,R1,SE02_S,Sentence clarity,S,76,3,73,0,0.039473684210526314
+anthropic/claude-haiku-5.5,R1,SE02_I,Sentence clarity,I,76,25,51,0,0.32894736842105265
+anthropic/claude-haiku-5.5,R1,GR01_F,Grammar,F,73,54,19,3,0.7397260273972602
+anthropic/claude-haiku-5.5,R1,GR01_S,Grammar,S,76,2,74,0,0.02631578947368421
+anthropic/claude-haiku-5.5,R1,GR01_I,Grammar,I,75,54,21,1,0.72
+anthropic/claude-haiku-5.5,R1,ME01_F,Spelling,F,72,35,37,4,0.4861111111111111
+anthropic/claude-haiku-5.5,R1,ME01_S,Spelling,S,74,0,74,2,0.0
+anthropic/claude-haiku-5.5,R1,ME01_I,Spelling,I,72,35,37,4,0.4861111111111111
+anthropic/claude-haiku-5.5,R1,ME02_F,Punctuation,F,74,29,45,2,0.3918918918918919
+anthropic/claude-haiku-5.5,R1,ME02_S,Punctuation,S,75,0,75,1,0.0
+anthropic/claude-haiku-5.5,R1,ME02_I,Punctuation,I,75,29,46,1,0.38666666666666666
+anthropic/claude-haiku-5.5,R1,ME03_F,Capitalization,F,76,9,67,0,0.11842105263157894
+anthropic/claude-haiku-5.5,R1,ME03_S,Capitalization,S,76,0,76,0,0.0
+anthropic/claude-haiku-5.5,R1,ME03_I,Capitalization,I,76,9,67,0,0.11842105263157894
+anthropic/claude-haiku-5.5,R1,X01,Other identifiable writing target,residual,76,33,43,0,0.4342105263157895
+anthropic/claude-haiku-5.5,R1,X02,Nonspecific evaluation of writing,residual,76,0,76,0,0.0
+anthropic/claude-haiku-5.5,R1,X03,Person-directed comment,residual,76,1,75,0,0.013157894736842105
+anthropic/claude-haiku-5.5,C,AR01_F,Thesis and position,F,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,C,AR01_S,Thesis and position,S,76,58,18,0,0.7631578947368421
+anthropic/claude-haiku-5.5,C,AR01_I,Thesis and position,I,76,70,6,0,0.9210526315789473
+anthropic/claude-haiku-5.5,C,AR02_F,Supporting claims,F,75,75,0,1,1.0
+anthropic/claude-haiku-5.5,C,AR02_S,Supporting claims,S,76,45,31,0,0.5921052631578947
+anthropic/claude-haiku-5.5,C,AR02_I,Supporting claims,I,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,C,AR03_F,Evidence,F,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,C,AR03_S,Evidence,S,76,50,26,0,0.6578947368421053
+anthropic/claude-haiku-5.5,C,AR03_I,Evidence,I,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,C,AR04_F,Attribution and citations,F,76,68,8,0,0.8947368421052632
+anthropic/claude-haiku-5.5,C,AR04_S,Attribution and citations,S,76,2,74,0,0.02631578947368421
+anthropic/claude-haiku-5.5,C,AR04_I,Attribution and citations,I,76,66,10,0,0.868421052631579
+anthropic/claude-haiku-5.5,C,AR05_F,Reasoning,F,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,C,AR05_S,Reasoning,S,76,54,22,0,0.7105263157894737
+anthropic/claude-haiku-5.5,C,AR05_I,Reasoning,I,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,C,AR06_F,Opposing views,F,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,C,AR06_S,Opposing views,S,76,63,13,0,0.8289473684210527
+anthropic/claude-haiku-5.5,C,AR06_I,Opposing views,I,76,75,1,0,0.9868421052631579
+anthropic/claude-haiku-5.5,C,AR07_F,Response to opposition,F,76,71,5,0,0.9342105263157895
+anthropic/claude-haiku-5.5,C,AR07_S,Response to opposition,S,76,21,55,0,0.27631578947368424
+anthropic/claude-haiku-5.5,C,AR07_I,Response to opposition,I,76,71,5,0,0.9342105263157895
+anthropic/claude-haiku-5.5,C,OR01_F,Overall structure,F,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,C,OR01_S,Overall structure,S,76,63,13,0,0.8289473684210527
+anthropic/claude-haiku-5.5,C,OR01_I,Overall structure,I,76,75,1,0,0.9868421052631579
+anthropic/claude-haiku-5.5,C,OR02_F,Paragraph organization,F,75,62,13,1,0.8266666666666667
+anthropic/claude-haiku-5.5,C,OR02_S,Paragraph organization,S,75,12,63,1,0.16
+anthropic/claude-haiku-5.5,C,OR02_I,Paragraph organization,I,75,56,19,1,0.7466666666666667
+anthropic/claude-haiku-5.5,C,OR03_F,Connections and transitions,F,76,66,10,0,0.868421052631579
+anthropic/claude-haiku-5.5,C,OR03_S,Connections and transitions,S,76,27,49,0,0.35526315789473684
+anthropic/claude-haiku-5.5,C,OR03_I,Connections and transitions,I,76,53,23,0,0.6973684210526315
+anthropic/claude-haiku-5.5,C,LX01_F,Word choice and precision,F,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,C,LX01_S,Word choice and precision,S,76,23,53,0,0.3026315789473684
+anthropic/claude-haiku-5.5,C,LX01_I,Word choice and precision,I,76,76,0,0,1.0
+anthropic/claude-haiku-5.5,C,LX02_F,Register and tone,F,75,56,19,1,0.7466666666666667
+anthropic/claude-haiku-5.5,C,LX02_S,Register and tone,S,75,17,58,1,0.22666666666666666
+anthropic/claude-haiku-5.5,C,LX02_I,Register and tone,I,75,56,19,1,0.7466666666666667
+anthropic/claude-haiku-5.5,C,SE01_F,Sentence structure,F,74,59,15,2,0.7972972972972973
+anthropic/claude-haiku-5.5,C,SE01_S,Sentence structure,S,73,5,68,3,0.0684931506849315
+anthropic/claude-haiku-5.5,C,SE01_I,Sentence structure,I,74,57,17,2,0.7702702702702703
+anthropic/claude-haiku-5.5,C,SE02_F,Sentence clarity,F,75,35,40,1,0.4666666666666667
+anthropic/claude-haiku-5.5,C,SE02_S,Sentence clarity,S,75,1,74,1,0.013333333333333334
+anthropic/claude-haiku-5.5,C,SE02_I,Sentence clarity,I,75,32,43,1,0.4266666666666667
+anthropic/claude-haiku-5.5,C,GR01_F,Grammar,F,76,68,8,0,0.8947368421052632
+anthropic/claude-haiku-5.5,C,GR01_S,Grammar,S,76,0,76,0,0.0
+anthropic/claude-haiku-5.5,C,GR01_I,Grammar,I,76,67,9,0,0.881578947368421
+anthropic/claude-haiku-5.5,C,ME01_F,Spelling,F,75,42,33,1,0.56
+anthropic/claude-haiku-5.5,C,ME01_S,Spelling,S,75,0,75,1,0.0
+anthropic/claude-haiku-5.5,C,ME01_I,Spelling,I,75,42,33,1,0.56
+anthropic/claude-haiku-5.5,C,ME02_F,Punctuation,F,76,54,22,0,0.7105263157894737
+anthropic/claude-haiku-5.5,C,ME02_S,Punctuation,S,76,2,74,0,0.02631578947368421
+anthropic/claude-haiku-5.5,C,ME02_I,Punctuation,I,76,53,23,0,0.6973684210526315
+anthropic/claude-haiku-5.5,C,ME03_F,Capitalization,F,76,12,64,0,0.15789473684210525
+anthropic/claude-haiku-5.5,C,ME03_S,Capitalization,S,76,1,75,0,0.013157894736842105
+anthropic/claude-haiku-5.5,C,ME03_I,Capitalization,I,76,10,66,0,0.13157894736842105
+anthropic/claude-haiku-5.5,C,X01,Other identifiable writing target,residual,76,45,31,0,0.5921052631578947
+anthropic/claude-haiku-5.5,C,X02,Nonspecific evaluation of writing,residual,76,50,26,0,0.6578947368421053
+anthropic/claude-haiku-5.5,C,X03,Person-directed comment,residual,76,7,69,0,0.09210526315789473
+google/gemini-4-argon,R1,AR01_F,Thesis and position,F,76,76,0,0,1.0
+google/gemini-4-argon,R1,AR01_S,Thesis and position,S,76,59,17,0,0.7763157894736842
+google/gemini-4-argon,R1,AR01_I,Thesis and position,I,76,37,39,0,0.4868421052631579
+google/gemini-4-argon,R1,AR02_F,Supporting claims,F,76,70,6,0,0.9210526315789473
+google/gemini-4-argon,R1,AR02_S,Supporting claims,S,76,38,38,0,0.5
+google/gemini-4-argon,R1,AR02_I,Supporting claims,I,76,24,52,0,0.3157894736842105
+google/gemini-4-argon,R1,AR03_F,Evidence,F,76,75,1,0,0.9868421052631579
+google/gemini-4-argon,R1,AR03_S,Evidence,S,76,24,52,0,0.3157894736842105
+google/gemini-4-argon,R1,AR03_I,Evidence,I,76,67,9,0,0.881578947368421
+google/gemini-4-argon,R1,AR04_F,Attribution and citations,F,76,66,10,0,0.868421052631579
+google/gemini-4-argon,R1,AR04_S,Attribution and citations,S,76,7,69,0,0.09210526315789473
+google/gemini-4-argon,R1,AR04_I,Attribution and citations,I,76,59,17,0,0.7763157894736842
+google/gemini-4-argon,R1,AR05_F,Reasoning,F,76,73,3,0,0.9605263157894737
+google/gemini-4-argon,R1,AR05_S,Reasoning,S,76,53,23,0,0.6973684210526315
+google/gemini-4-argon,R1,AR05_I,Reasoning,I,76,48,28,0,0.631578947368421
+google/gemini-4-argon,R1,AR06_F,Opposing views,F,76,75,1,0,0.9868421052631579
+google/gemini-4-argon,R1,AR06_S,Opposing views,S,76,67,9,0,0.881578947368421
+google/gemini-4-argon,R1,AR06_I,Opposing views,I,76,10,66,0,0.13157894736842105
+google/gemini-4-argon,R1,AR07_F,Response to opposition,F,76,71,5,0,0.9342105263157895
+google/gemini-4-argon,R1,AR07_S,Response to opposition,S,76,44,32,0,0.5789473684210527
+google/gemini-4-argon,R1,AR07_I,Response to opposition,I,76,30,46,0,0.39473684210526316
+google/gemini-4-argon,R1,OR01_F,Overall structure,F,76,72,4,0,0.9473684210526315
+google/gemini-4-argon,R1,OR01_S,Overall structure,S,76,46,30,0,0.6052631578947368
+google/gemini-4-argon,R1,OR01_I,Overall structure,I,76,61,15,0,0.8026315789473685
+google/gemini-4-argon,R1,OR02_F,Paragraph organization,F,76,69,7,0,0.9078947368421053
+google/gemini-4-argon,R1,OR02_S,Paragraph organization,S,76,17,59,0,0.2236842105263158
+google/gemini-4-argon,R1,OR02_I,Paragraph organization,I,76,55,21,0,0.7236842105263158
+google/gemini-4-argon,R1,OR03_F,Connections and transitions,F,71,15,56,5,0.2112676056338028
+google/gemini-4-argon,R1,OR03_S,Connections and transitions,S,71,6,65,5,0.08450704225352113
+google/gemini-4-argon,R1,OR03_I,Connections and transitions,I,71,8,63,5,0.11267605633802817
+google/gemini-4-argon,R1,LX01_F,Word choice and precision,F,75,67,8,1,0.8933333333333333
+google/gemini-4-argon,R1,LX01_S,Word choice and precision,S,75,46,29,1,0.6133333333333333
+google/gemini-4-argon,R1,LX01_I,Word choice and precision,I,75,27,48,1,0.36
+google/gemini-4-argon,R1,LX02_F,Register and tone,F,76,20,56,0,0.2631578947368421
+google/gemini-4-argon,R1,LX02_S,Register and tone,S,76,5,71,0,0.06578947368421052
+google/gemini-4-argon,R1,LX02_I,Register and tone,I,76,15,61,0,0.19736842105263158
+google/gemini-4-argon,R1,SE01_F,Sentence structure,F,76,37,39,0,0.4868421052631579
+google/gemini-4-argon,R1,SE01_S,Sentence structure,S,76,20,56,0,0.2631578947368421
+google/gemini-4-argon,R1,SE01_I,Sentence structure,I,76,19,57,0,0.25
+google/gemini-4-argon,R1,SE02_F,Sentence clarity,F,76,58,18,0,0.7631578947368421
+google/gemini-4-argon,R1,SE02_S,Sentence clarity,S,76,46,30,0,0.6052631578947368
+google/gemini-4-argon,R1,SE02_I,Sentence clarity,I,76,12,64,0,0.15789473684210525
+google/gemini-4-argon,R1,GR01_F,Grammar,F,74,72,2,2,0.972972972972973
+google/gemini-4-argon,R1,GR01_S,Grammar,S,76,48,28,0,0.631578947368421
+google/gemini-4-argon,R1,GR01_I,Grammar,I,75,30,45,1,0.4
+google/gemini-4-argon,R1,ME01_F,Spelling,F,74,48,26,2,0.6486486486486487
+google/gemini-4-argon,R1,ME01_S,Spelling,S,75,37,38,1,0.49333333333333335
+google/gemini-4-argon,R1,ME01_I,Spelling,I,75,15,60,1,0.2
+google/gemini-4-argon,R1,ME02_F,Punctuation,F,76,8,68,0,0.10526315789473684
+google/gemini-4-argon,R1,ME02_S,Punctuation,S,76,1,75,0,0.013157894736842105
+google/gemini-4-argon,R1,ME02_I,Punctuation,I,76,8,68,0,0.10526315789473684
+google/gemini-4-argon,R1,ME03_F,Capitalization,F,76,2,74,0,0.02631578947368421
+google/gemini-4-argon,R1,ME03_S,Capitalization,S,76,0,76,0,0.0
+google/gemini-4-argon,R1,ME03_I,Capitalization,I,76,2,74,0,0.02631578947368421
+google/gemini-4-argon,R1,X01,Other identifiable writing target,residual,76,30,46,0,0.39473684210526316
+google/gemini-4-argon,R1,X02,Nonspecific evaluation of writing,residual,76,0,76,0,0.0
+google/gemini-4-argon,R1,X03,Person-directed comment,residual,76,0,76,0,0.0
+google/gemini-4-argon,C,AR01_F,Thesis and position,F,76,71,5,0,0.9342105263157895
+google/gemini-4-argon,C,AR01_S,Thesis and position,S,76,54,22,0,0.7105263157894737
+google/gemini-4-argon,C,AR01_I,Thesis and position,I,76,34,42,0,0.4473684210526316
+google/gemini-4-argon,C,AR02_F,Supporting claims,F,74,69,5,2,0.9324324324324325
+google/gemini-4-argon,C,AR02_S,Supporting claims,S,74,36,38,2,0.4864864864864865
+google/gemini-4-argon,C,AR02_I,Supporting claims,I,74,59,15,2,0.7972972972972973
+google/gemini-4-argon,C,AR03_F,Evidence,F,76,68,8,0,0.8947368421052632
+google/gemini-4-argon,C,AR03_S,Evidence,S,76,54,22,0,0.7105263157894737
+google/gemini-4-argon,C,AR03_I,Evidence,I,76,34,42,0,0.4473684210526316
+google/gemini-4-argon,C,AR04_F,Attribution and citations,F,76,26,50,0,0.34210526315789475
+google/gemini-4-argon,C,AR04_S,Attribution and citations,S,76,4,72,0,0.05263157894736842
+google/gemini-4-argon,C,AR04_I,Attribution and citations,I,76,22,54,0,0.2894736842105263
+google/gemini-4-argon,C,AR05_F,Reasoning,F,76,75,1,0,0.9868421052631579
+google/gemini-4-argon,C,AR05_S,Reasoning,S,76,64,12,0,0.8421052631578947
+google/gemini-4-argon,C,AR05_I,Reasoning,I,76,61,15,0,0.8026315789473685
+google/gemini-4-argon,C,AR06_F,Opposing views,F,76,73,3,0,0.9605263157894737
+google/gemini-4-argon,C,AR06_S,Opposing views,S,76,66,10,0,0.868421052631579
+google/gemini-4-argon,C,AR06_I,Opposing views,I,76,25,51,0,0.32894736842105265
+google/gemini-4-argon,C,AR07_F,Response to opposition,F,74,54,20,2,0.7297297297297297
+google/gemini-4-argon,C,AR07_S,Response to opposition,S,74,39,35,2,0.527027027027027
+google/gemini-4-argon,C,AR07_I,Response to opposition,I,74,32,42,2,0.43243243243243246
+google/gemini-4-argon,C,OR01_F,Overall structure,F,76,75,1,0,0.9868421052631579
+google/gemini-4-argon,C,OR01_S,Overall structure,S,76,71,5,0,0.9342105263157895
+google/gemini-4-argon,C,OR01_I,Overall structure,I,76,68,8,0,0.8947368421052632
+google/gemini-4-argon,C,OR02_F,Paragraph organization,F,75,62,13,1,0.8266666666666667
+google/gemini-4-argon,C,OR02_S,Paragraph organization,S,75,33,42,1,0.44
+google/gemini-4-argon,C,OR02_I,Paragraph organization,I,75,48,27,1,0.64
+google/gemini-4-argon,C,OR03_F,Connections and transitions,F,76,66,10,0,0.868421052631579
+google/gemini-4-argon,C,OR03_S,Connections and transitions,S,76,48,28,0,0.631578947368421
+google/gemini-4-argon,C,OR03_I,Connections and transitions,I,76,45,31,0,0.5921052631578947
+google/gemini-4-argon,C,LX01_F,Word choice and precision,F,76,76,0,0,1.0
+google/gemini-4-argon,C,LX01_S,Word choice and precision,S,76,32,44,0,0.42105263157894735
+google/gemini-4-argon,C,LX01_I,Word choice and precision,I,75,74,1,1,0.9866666666666667
+google/gemini-4-argon,C,LX02_F,Register and tone,F,76,67,9,0,0.881578947368421
+google/gemini-4-argon,C,LX02_S,Register and tone,S,76,43,33,0,0.5657894736842105
+google/gemini-4-argon,C,LX02_I,Register and tone,I,76,55,21,0,0.7236842105263158
+google/gemini-4-argon,C,SE01_F,Sentence structure,F,76,66,10,0,0.868421052631579
+google/gemini-4-argon,C,SE01_S,Sentence structure,S,76,8,68,0,0.10526315789473684
+google/gemini-4-argon,C,SE01_I,Sentence structure,I,76,62,14,0,0.8157894736842105
+google/gemini-4-argon,C,SE02_F,Sentence clarity,F,74,11,63,2,0.14864864864864866
+google/gemini-4-argon,C,SE02_S,Sentence clarity,S,74,0,74,2,0.0
+google/gemini-4-argon,C,SE02_I,Sentence clarity,I,74,9,65,2,0.12162162162162163
+google/gemini-4-argon,C,GR01_F,Grammar,F,76,73,3,0,0.9605263157894737
+google/gemini-4-argon,C,GR01_S,Grammar,S,76,10,66,0,0.13157894736842105
+google/gemini-4-argon,C,GR01_I,Grammar,I,76,71,5,0,0.9342105263157895
+google/gemini-4-argon,C,ME01_F,Spelling,F,74,49,25,2,0.6621621621621622
+google/gemini-4-argon,C,ME01_S,Spelling,S,74,2,72,2,0.02702702702702703
+google/gemini-4-argon,C,ME01_I,Spelling,I,73,47,26,3,0.6438356164383562
+google/gemini-4-argon,C,ME02_F,Punctuation,F,75,62,13,1,0.8266666666666667
+google/gemini-4-argon,C,ME02_S,Punctuation,S,75,3,72,1,0.04
+google/gemini-4-argon,C,ME02_I,Punctuation,I,75,62,13,1,0.8266666666666667
+google/gemini-4-argon,C,ME03_F,Capitalization,F,76,13,63,0,0.17105263157894737
+google/gemini-4-argon,C,ME03_S,Capitalization,S,76,0,76,0,0.0
+google/gemini-4-argon,C,ME03_I,Capitalization,I,76,12,64,0,0.15789473684210525
+google/gemini-4-argon,C,X01,Other identifiable writing target,residual,76,51,25,0,0.6710526315789473
+google/gemini-4-argon,C,X02,Nonspecific evaluation of writing,residual,76,75,1,0,0.9868421052631579
+google/gemini-4-argon,C,X03,Person-directed comment,residual,76,28,48,0,0.3684210526315789
+google/gemini-3.8-flash,R1,AR01_F,Thesis and position,F,76,75,1,0,0.9868421052631579
+google/gemini-3.8-flash,R1,AR01_S,Thesis and position,S,76,64,12,0,0.8421052631578947
+google/gemini-3.8-flash,R1,AR01_I,Thesis and position,I,76,26,50,0,0.34210526315789475
+google/gemini-3.8-flash,R1,AR02_F,Supporting claims,F,76,51,25,0,0.6710526315789473
+google/gemini-3.8-flash,R1,AR02_S,Supporting claims,S,76,26,50,0,0.34210526315789475
+google/gemini-3.8-flash,R1,AR02_I,Supporting claims,I,76,14,62,0,0.18421052631578946
+google/gemini-3.8-flash,R1,AR03_F,Evidence,F,75,66,9,1,0.88
+google/gemini-3.8-flash,R1,AR03_S,Evidence,S,75,35,40,1,0.4666666666666667
+google/gemini-3.8-flash,R1,AR03_I,Evidence,I,75,54,21,1,0.72
+google/gemini-3.8-flash,R1,AR04_F,Attribution and citations,F,76,44,32,0,0.5789473684210527
+google/gemini-3.8-flash,R1,AR04_S,Attribution and citations,S,76,5,71,0,0.06578947368421052
+google/gemini-3.8-flash,R1,AR04_I,Attribution and citations,I,76,35,41,0,0.4605263157894737
+google/gemini-3.8-flash,R1,AR05_F,Reasoning,F,76,73,3,0,0.9605263157894737
+google/gemini-3.8-flash,R1,AR05_S,Reasoning,S,76,54,22,0,0.7105263157894737
+google/gemini-3.8-flash,R1,AR05_I,Reasoning,I,76,30,46,0,0.39473684210526316
+google/gemini-3.8-flash,R1,AR06_F,Opposing views,F,76,72,4,0,0.9473684210526315
+google/gemini-3.8-flash,R1,AR06_S,Opposing views,S,76,62,14,0,0.8157894736842105
+google/gemini-3.8-flash,R1,AR06_I,Opposing views,I,76,11,65,0,0.14473684210526316
+google/gemini-3.8-flash,R1,AR07_F,Response to opposition,F,76,68,8,0,0.8947368421052632
+google/gemini-3.8-flash,R1,AR07_S,Response to opposition,S,76,39,37,0,0.5131578947368421
+google/gemini-3.8-flash,R1,AR07_I,Response to opposition,I,76,31,45,0,0.40789473684210525
+google/gemini-3.8-flash,R1,OR01_F,Overall structure,F,76,74,2,0,0.9736842105263158
+google/gemini-3.8-flash,R1,OR01_S,Overall structure,S,76,22,54,0,0.2894736842105263
+google/gemini-3.8-flash,R1,OR01_I,Overall structure,I,76,66,10,0,0.868421052631579
+google/gemini-3.8-flash,R1,OR02_F,Paragraph organization,F,72,59,13,4,0.8194444444444444
+google/gemini-3.8-flash,R1,OR02_S,Paragraph organization,S,72,9,63,4,0.125
+google/gemini-3.8-flash,R1,OR02_I,Paragraph organization,I,72,52,20,4,0.7222222222222222
+google/gemini-3.8-flash,R1,OR03_F,Connections and transitions,F,74,24,50,2,0.32432432432432434
+google/gemini-3.8-flash,R1,OR03_S,Connections and transitions,S,74,8,66,2,0.10810810810810811
+google/gemini-3.8-flash,R1,OR03_I,Connections and transitions,I,74,14,60,2,0.1891891891891892
+google/gemini-3.8-flash,R1,LX01_F,Word choice and precision,F,76,50,26,0,0.6578947368421053
+google/gemini-3.8-flash,R1,LX01_S,Word choice and precision,S,76,35,41,0,0.4605263157894737
+google/gemini-3.8-flash,R1,LX01_I,Word choice and precision,I,76,16,60,0,0.21052631578947367
+google/gemini-3.8-flash,R1,LX02_F,Register and tone,F,76,29,47,0,0.3815789473684211
+google/gemini-3.8-flash,R1,LX02_S,Register and tone,S,76,21,55,0,0.27631578947368424
+google/gemini-3.8-flash,R1,LX02_I,Register and tone,I,76,9,67,0,0.11842105263157894
+google/gemini-3.8-flash,R1,SE01_F,Sentence structure,F,76,41,35,0,0.5394736842105263
+google/gemini-3.8-flash,R1,SE01_S,Sentence structure,S,76,29,47,0,0.3815789473684211
+google/gemini-3.8-flash,R1,SE01_I,Sentence structure,I,76,10,66,0,0.13157894736842105
+google/gemini-3.8-flash,R1,SE02_F,Sentence clarity,F,76,23,53,0,0.3026315789473684
+google/gemini-3.8-flash,R1,SE02_S,Sentence clarity,S,76,18,58,0,0.23684210526315788
+google/gemini-3.8-flash,R1,SE02_I,Sentence clarity,I,76,4,72,0,0.05263157894736842
+google/gemini-3.8-flash,R1,GR01_F,Grammar,F,74,58,16,2,0.7837837837837838
+google/gemini-3.8-flash,R1,GR01_S,Grammar,S,76,37,39,0,0.4868421052631579
+google/gemini-3.8-flash,R1,GR01_I,Grammar,I,74,26,48,2,0.35135135135135137
+google/gemini-3.8-flash,R1,ME01_F,Spelling,F,74,44,30,2,0.5945945945945946
+google/gemini-3.8-flash,R1,ME01_S,Spelling,S,74,29,45,2,0.3918918918918919
+google/gemini-3.8-flash,R1,ME01_I,Spelling,I,73,14,59,3,0.1917808219178082
+google/gemini-3.8-flash,R1,ME02_F,Punctuation,F,75,16,59,1,0.21333333333333335
+google/gemini-3.8-flash,R1,ME02_S,Punctuation,S,75,6,69,1,0.08
+google/gemini-3.8-flash,R1,ME02_I,Punctuation,I,75,10,65,1,0.13333333333333333
+google/gemini-3.8-flash,R1,ME03_F,Capitalization,F,76,1,75,0,0.013157894736842105
+google/gemini-3.8-flash,R1,ME03_S,Capitalization,S,76,0,76,0,0.0
+google/gemini-3.8-flash,R1,ME03_I,Capitalization,I,76,1,75,0,0.013157894736842105
+google/gemini-3.8-flash,R1,X01,Other identifiable writing target,residual,76,39,37,0,0.5131578947368421
+google/gemini-3.8-flash,R1,X02,Nonspecific evaluation of writing,residual,76,1,75,0,0.013157894736842105
+google/gemini-3.8-flash,R1,X03,Person-directed comment,residual,76,0,76,0,0.0
+google/gemini-3.8-flash,C,AR01_F,Thesis and position,F,76,71,5,0,0.9342105263157895
+google/gemini-3.8-flash,C,AR01_S,Thesis and position,S,76,53,23,0,0.6973684210526315
+google/gemini-3.8-flash,C,AR01_I,Thesis and position,I,76,36,40,0,0.47368421052631576
+google/gemini-3.8-flash,C,AR02_F,Supporting claims,F,76,73,3,0,0.9605263157894737
+google/gemini-3.8-flash,C,AR02_S,Supporting claims,S,76,35,41,0,0.4605263157894737
+google/gemini-3.8-flash,C,AR02_I,Supporting claims,I,76,65,11,0,0.8552631578947368
+google/gemini-3.8-flash,C,AR03_F,Evidence,F,76,69,7,0,0.9078947368421053
+google/gemini-3.8-flash,C,AR03_S,Evidence,S,76,44,32,0,0.5789473684210527
+google/gemini-3.8-flash,C,AR03_I,Evidence,I,76,48,28,0,0.631578947368421
+google/gemini-3.8-flash,C,AR04_F,Attribution and citations,F,75,33,42,1,0.44
+google/gemini-3.8-flash,C,AR04_S,Attribution and citations,S,75,7,68,1,0.09333333333333334
+google/gemini-3.8-flash,C,AR04_I,Attribution and citations,I,75,26,49,1,0.3466666666666667
+google/gemini-3.8-flash,C,AR05_F,Reasoning,F,76,75,1,0,0.9868421052631579
+google/gemini-3.8-flash,C,AR05_S,Reasoning,S,76,51,25,0,0.6710526315789473
+google/gemini-3.8-flash,C,AR05_I,Reasoning,I,76,72,4,0,0.9473684210526315
+google/gemini-3.8-flash,C,AR06_F,Opposing views,F,76,73,3,0,0.9605263157894737
+google/gemini-3.8-flash,C,AR06_S,Opposing views,S,76,54,22,0,0.7105263157894737
+google/gemini-3.8-flash,C,AR06_I,Opposing views,I,76,48,28,0,0.631578947368421
+google/gemini-3.8-flash,C,AR07_F,Response to opposition,F,75,58,17,1,0.7733333333333333
+google/gemini-3.8-flash,C,AR07_S,Response to opposition,S,75,25,50,1,0.3333333333333333
+google/gemini-3.8-flash,C,AR07_I,Response to opposition,I,75,46,29,1,0.6133333333333333
+google/gemini-3.8-flash,C,OR01_F,Overall structure,F,76,75,1,0,0.9868421052631579
+google/gemini-3.8-flash,C,OR01_S,Overall structure,S,76,57,19,0,0.75
+google/gemini-3.8-flash,C,OR01_I,Overall structure,I,76,59,17,0,0.7763157894736842
+google/gemini-3.8-flash,C,OR02_F,Paragraph organization,F,74,52,22,2,0.7027027027027027
+google/gemini-3.8-flash,C,OR02_S,Paragraph organization,S,74,12,62,2,0.16216216216216217
+google/gemini-3.8-flash,C,OR02_I,Paragraph organization,I,74,42,32,2,0.5675675675675675
+google/gemini-3.8-flash,C,OR03_F,Connections and transitions,F,75,60,15,1,0.8
+google/gemini-3.8-flash,C,OR03_S,Connections and transitions,S,75,28,47,1,0.37333333333333335
+google/gemini-3.8-flash,C,OR03_I,Connections and transitions,I,75,46,29,1,0.6133333333333333
+google/gemini-3.8-flash,C,LX01_F,Word choice and precision,F,74,74,0,2,1.0
+google/gemini-3.8-flash,C,LX01_S,Word choice and precision,S,75,6,69,1,0.08
+google/gemini-3.8-flash,C,LX01_I,Word choice and precision,I,75,75,0,1,1.0
+google/gemini-3.8-flash,C,LX02_F,Register and tone,F,76,62,14,0,0.8157894736842105
+google/gemini-3.8-flash,C,LX02_S,Register and tone,S,76,26,50,0,0.34210526315789475
+google/gemini-3.8-flash,C,LX02_I,Register and tone,I,76,59,17,0,0.7763157894736842
+google/gemini-3.8-flash,C,SE01_F,Sentence structure,F,74,56,18,2,0.7567567567567568
+google/gemini-3.8-flash,C,SE01_S,Sentence structure,S,74,1,73,2,0.013513513513513514
+google/gemini-3.8-flash,C,SE01_I,Sentence structure,I,74,54,20,2,0.7297297297297297
+google/gemini-3.8-flash,C,SE02_F,Sentence clarity,F,75,14,61,1,0.18666666666666668
+google/gemini-3.8-flash,C,SE02_S,Sentence clarity,S,75,0,75,1,0.0
+google/gemini-3.8-flash,C,SE02_I,Sentence clarity,I,75,13,62,1,0.17333333333333334
+google/gemini-3.8-flash,C,GR01_F,Grammar,F,75,61,14,1,0.8133333333333334
+google/gemini-3.8-flash,C,GR01_S,Grammar,S,75,0,75,1,0.0
+google/gemini-3.8-flash,C,GR01_I,Grammar,I,75,60,15,1,0.8
+google/gemini-3.8-flash,C,ME01_F,Spelling,F,75,36,39,1,0.48
+google/gemini-3.8-flash,C,ME01_S,Spelling,S,75,0,75,1,0.0
+google/gemini-3.8-flash,C,ME01_I,Spelling,I,75,35,40,1,0.4666666666666667
+google/gemini-3.8-flash,C,ME02_F,Punctuation,F,76,44,32,0,0.5789473684210527
+google/gemini-3.8-flash,C,ME02_S,Punctuation,S,76,1,75,0,0.013157894736842105
+google/gemini-3.8-flash,C,ME02_I,Punctuation,I,76,44,32,0,0.5789473684210527
+google/gemini-3.8-flash,C,ME03_F,Capitalization,F,76,10,66,0,0.13157894736842105
+google/gemini-3.8-flash,C,ME03_S,Capitalization,S,76,0,76,0,0.0
+google/gemini-3.8-flash,C,ME03_I,Capitalization,I,76,10,66,0,0.13157894736842105
+google/gemini-3.8-flash,C,X01,Other identifiable writing target,residual,76,38,38,0,0.5
+google/gemini-3.8-flash,C,X02,Nonspecific evaluation of writing,residual,76,19,57,0,0.25
+google/gemini-3.8-flash,C,X03,Person-directed comment,residual,76,4,72,0,0.05263157894736842
+deepseek/deepseek-v4.1-flash-1017,R1,AR01_F,Thesis and position,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,R1,AR01_S,Thesis and position,S,76,68,8,0,0.8947368421052632
+deepseek/deepseek-v4.1-flash-1017,R1,AR01_I,Thesis and position,I,76,26,50,0,0.34210526315789475
+deepseek/deepseek-v4.1-flash-1017,R1,AR02_F,Supporting claims,F,76,72,4,0,0.9473684210526315
+deepseek/deepseek-v4.1-flash-1017,R1,AR02_S,Supporting claims,S,76,49,27,0,0.6447368421052632
+deepseek/deepseek-v4.1-flash-1017,R1,AR02_I,Supporting claims,I,76,37,39,0,0.4868421052631579
+deepseek/deepseek-v4.1-flash-1017,R1,AR03_F,Evidence,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,R1,AR03_S,Evidence,S,76,22,54,0,0.2894736842105263
+deepseek/deepseek-v4.1-flash-1017,R1,AR03_I,Evidence,I,76,73,3,0,0.9605263157894737
+deepseek/deepseek-v4.1-flash-1017,R1,AR04_F,Attribution and citations,F,76,63,13,0,0.8289473684210527
+deepseek/deepseek-v4.1-flash-1017,R1,AR04_S,Attribution and citations,S,76,4,72,0,0.05263157894736842
+deepseek/deepseek-v4.1-flash-1017,R1,AR04_I,Attribution and citations,I,76,60,16,0,0.7894736842105263
+deepseek/deepseek-v4.1-flash-1017,R1,AR05_F,Reasoning,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,R1,AR05_S,Reasoning,S,76,40,36,0,0.5263157894736842
+deepseek/deepseek-v4.1-flash-1017,R1,AR05_I,Reasoning,I,76,74,2,0,0.9736842105263158
+deepseek/deepseek-v4.1-flash-1017,R1,AR06_F,Opposing views,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,R1,AR06_S,Opposing views,S,76,60,16,0,0.7894736842105263
+deepseek/deepseek-v4.1-flash-1017,R1,AR06_I,Opposing views,I,76,29,47,0,0.3815789473684211
+deepseek/deepseek-v4.1-flash-1017,R1,AR07_F,Response to opposition,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,R1,AR07_S,Response to opposition,S,76,23,53,0,0.3026315789473684
+deepseek/deepseek-v4.1-flash-1017,R1,AR07_I,Response to opposition,I,76,69,7,0,0.9078947368421053
+deepseek/deepseek-v4.1-flash-1017,R1,OR01_F,Overall structure,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,R1,OR01_S,Overall structure,S,76,59,17,0,0.7763157894736842
+deepseek/deepseek-v4.1-flash-1017,R1,OR01_I,Overall structure,I,75,61,14,1,0.8133333333333334
+deepseek/deepseek-v4.1-flash-1017,R1,OR02_F,Paragraph organization,F,74,64,10,2,0.8648648648648649
+deepseek/deepseek-v4.1-flash-1017,R1,OR02_S,Paragraph organization,S,74,18,56,2,0.24324324324324326
+deepseek/deepseek-v4.1-flash-1017,R1,OR02_I,Paragraph organization,I,74,50,24,2,0.6756756756756757
+deepseek/deepseek-v4.1-flash-1017,R1,OR03_F,Connections and transitions,F,72,27,45,4,0.375
+deepseek/deepseek-v4.1-flash-1017,R1,OR03_S,Connections and transitions,S,72,19,53,4,0.2638888888888889
+deepseek/deepseek-v4.1-flash-1017,R1,OR03_I,Connections and transitions,I,72,5,67,4,0.06944444444444445
+deepseek/deepseek-v4.1-flash-1017,R1,LX01_F,Word choice and precision,F,76,56,20,0,0.7368421052631579
+deepseek/deepseek-v4.1-flash-1017,R1,LX01_S,Word choice and precision,S,76,11,65,0,0.14473684210526316
+deepseek/deepseek-v4.1-flash-1017,R1,LX01_I,Word choice and precision,I,76,46,30,0,0.6052631578947368
+deepseek/deepseek-v4.1-flash-1017,R1,LX02_F,Register and tone,F,76,20,56,0,0.2631578947368421
+deepseek/deepseek-v4.1-flash-1017,R1,LX02_S,Register and tone,S,76,2,74,0,0.02631578947368421
+deepseek/deepseek-v4.1-flash-1017,R1,LX02_I,Register and tone,I,76,17,59,0,0.2236842105263158
+deepseek/deepseek-v4.1-flash-1017,R1,SE01_F,Sentence structure,F,76,14,62,0,0.18421052631578946
+deepseek/deepseek-v4.1-flash-1017,R1,SE01_S,Sentence structure,S,76,1,75,0,0.013157894736842105
+deepseek/deepseek-v4.1-flash-1017,R1,SE01_I,Sentence structure,I,76,13,63,0,0.17105263157894737
+deepseek/deepseek-v4.1-flash-1017,R1,SE02_F,Sentence clarity,F,74,38,36,2,0.5135135135135135
+deepseek/deepseek-v4.1-flash-1017,R1,SE02_S,Sentence clarity,S,74,22,52,2,0.2972972972972973
+deepseek/deepseek-v4.1-flash-1017,R1,SE02_I,Sentence clarity,I,74,16,58,2,0.21621621621621623
+deepseek/deepseek-v4.1-flash-1017,R1,GR01_F,Grammar,F,75,54,21,1,0.72
+deepseek/deepseek-v4.1-flash-1017,R1,GR01_S,Grammar,S,76,15,61,0,0.19736842105263158
+deepseek/deepseek-v4.1-flash-1017,R1,GR01_I,Grammar,I,76,48,28,0,0.631578947368421
+deepseek/deepseek-v4.1-flash-1017,R1,ME01_F,Spelling,F,75,32,43,1,0.4266666666666667
+deepseek/deepseek-v4.1-flash-1017,R1,ME01_S,Spelling,S,76,10,66,0,0.13157894736842105
+deepseek/deepseek-v4.1-flash-1017,R1,ME01_I,Spelling,I,76,27,49,0,0.35526315789473684
+deepseek/deepseek-v4.1-flash-1017,R1,ME02_F,Punctuation,F,76,7,69,0,0.09210526315789473
+deepseek/deepseek-v4.1-flash-1017,R1,ME02_S,Punctuation,S,76,0,76,0,0.0
+deepseek/deepseek-v4.1-flash-1017,R1,ME02_I,Punctuation,I,76,6,70,0,0.07894736842105263
+deepseek/deepseek-v4.1-flash-1017,R1,ME03_F,Capitalization,F,76,5,71,0,0.06578947368421052
+deepseek/deepseek-v4.1-flash-1017,R1,ME03_S,Capitalization,S,76,0,76,0,0.0
+deepseek/deepseek-v4.1-flash-1017,R1,ME03_I,Capitalization,I,76,5,71,0,0.06578947368421052
+deepseek/deepseek-v4.1-flash-1017,R1,X01,Other identifiable writing target,residual,76,40,36,0,0.5263157894736842
+deepseek/deepseek-v4.1-flash-1017,R1,X02,Nonspecific evaluation of writing,residual,76,0,76,0,0.0
+deepseek/deepseek-v4.1-flash-1017,R1,X03,Person-directed comment,residual,76,0,76,0,0.0
+deepseek/deepseek-v4.1-flash-1017,C,AR01_F,Thesis and position,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,C,AR01_S,Thesis and position,S,76,72,4,0,0.9473684210526315
+deepseek/deepseek-v4.1-flash-1017,C,AR01_I,Thesis and position,I,76,71,5,0,0.9342105263157895
+deepseek/deepseek-v4.1-flash-1017,C,AR02_F,Supporting claims,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,C,AR02_S,Supporting claims,S,76,46,30,0,0.6052631578947368
+deepseek/deepseek-v4.1-flash-1017,C,AR02_I,Supporting claims,I,76,75,1,0,0.9868421052631579
+deepseek/deepseek-v4.1-flash-1017,C,AR03_F,Evidence,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,C,AR03_S,Evidence,S,76,34,42,0,0.4473684210526316
+deepseek/deepseek-v4.1-flash-1017,C,AR03_I,Evidence,I,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,C,AR04_F,Attribution and citations,F,76,60,16,0,0.7894736842105263
+deepseek/deepseek-v4.1-flash-1017,C,AR04_S,Attribution and citations,S,76,2,74,0,0.02631578947368421
+deepseek/deepseek-v4.1-flash-1017,C,AR04_I,Attribution and citations,I,76,60,16,0,0.7894736842105263
+deepseek/deepseek-v4.1-flash-1017,C,AR05_F,Reasoning,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,C,AR05_S,Reasoning,S,76,46,30,0,0.6052631578947368
+deepseek/deepseek-v4.1-flash-1017,C,AR05_I,Reasoning,I,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,C,AR06_F,Opposing views,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,C,AR06_S,Opposing views,S,76,70,6,0,0.9210526315789473
+deepseek/deepseek-v4.1-flash-1017,C,AR06_I,Opposing views,I,76,70,6,0,0.9210526315789473
+deepseek/deepseek-v4.1-flash-1017,C,AR07_F,Response to opposition,F,74,63,11,2,0.8513513513513513
+deepseek/deepseek-v4.1-flash-1017,C,AR07_S,Response to opposition,S,74,21,53,2,0.28378378378378377
+deepseek/deepseek-v4.1-flash-1017,C,AR07_I,Response to opposition,I,74,61,13,2,0.8243243243243243
+deepseek/deepseek-v4.1-flash-1017,C,OR01_F,Overall structure,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,C,OR01_S,Overall structure,S,76,60,16,0,0.7894736842105263
+deepseek/deepseek-v4.1-flash-1017,C,OR01_I,Overall structure,I,76,73,3,0,0.9605263157894737
+deepseek/deepseek-v4.1-flash-1017,C,OR02_F,Paragraph organization,F,75,68,7,1,0.9066666666666666
+deepseek/deepseek-v4.1-flash-1017,C,OR02_S,Paragraph organization,S,75,15,60,1,0.2
+deepseek/deepseek-v4.1-flash-1017,C,OR02_I,Paragraph organization,I,75,64,11,1,0.8533333333333334
+deepseek/deepseek-v4.1-flash-1017,C,OR03_F,Connections and transitions,F,73,44,29,3,0.6027397260273972
+deepseek/deepseek-v4.1-flash-1017,C,OR03_S,Connections and transitions,S,73,12,61,3,0.1643835616438356
+deepseek/deepseek-v4.1-flash-1017,C,OR03_I,Connections and transitions,I,73,37,36,3,0.5068493150684932
+deepseek/deepseek-v4.1-flash-1017,C,LX01_F,Word choice and precision,F,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,C,LX01_S,Word choice and precision,S,76,13,63,0,0.17105263157894737
+deepseek/deepseek-v4.1-flash-1017,C,LX01_I,Word choice and precision,I,76,76,0,0,1.0
+deepseek/deepseek-v4.1-flash-1017,C,LX02_F,Register and tone,F,76,60,16,0,0.7894736842105263
+deepseek/deepseek-v4.1-flash-1017,C,LX02_S,Register and tone,S,76,24,52,0,0.3157894736842105
+deepseek/deepseek-v4.1-flash-1017,C,LX02_I,Register and tone,I,76,57,19,0,0.75
+deepseek/deepseek-v4.1-flash-1017,C,SE01_F,Sentence structure,F,75,57,18,1,0.76
+deepseek/deepseek-v4.1-flash-1017,C,SE01_S,Sentence structure,S,75,1,74,1,0.013333333333333334
+deepseek/deepseek-v4.1-flash-1017,C,SE01_I,Sentence structure,I,75,55,20,1,0.7333333333333333
+deepseek/deepseek-v4.1-flash-1017,C,SE02_F,Sentence clarity,F,75,18,57,1,0.24
+deepseek/deepseek-v4.1-flash-1017,C,SE02_S,Sentence clarity,S,75,0,75,1,0.0
+deepseek/deepseek-v4.1-flash-1017,C,SE02_I,Sentence clarity,I,75,18,57,1,0.24
+deepseek/deepseek-v4.1-flash-1017,C,GR01_F,Grammar,F,76,72,4,0,0.9473684210526315
+deepseek/deepseek-v4.1-flash-1017,C,GR01_S,Grammar,S,76,1,75,0,0.013157894736842105
+deepseek/deepseek-v4.1-flash-1017,C,GR01_I,Grammar,I,76,71,5,0,0.9342105263157895
+deepseek/deepseek-v4.1-flash-1017,C,ME01_F,Spelling,F,75,42,33,1,0.56
+deepseek/deepseek-v4.1-flash-1017,C,ME01_S,Spelling,S,76,0,76,0,0.0
+deepseek/deepseek-v4.1-flash-1017,C,ME01_I,Spelling,I,76,42,34,0,0.5526315789473685
+deepseek/deepseek-v4.1-flash-1017,C,ME02_F,Punctuation,F,76,51,25,0,0.6710526315789473
+deepseek/deepseek-v4.1-flash-1017,C,ME02_S,Punctuation,S,76,0,76,0,0.0
+deepseek/deepseek-v4.1-flash-1017,C,ME02_I,Punctuation,I,76,50,26,0,0.6578947368421053
+deepseek/deepseek-v4.1-flash-1017,C,ME03_F,Capitalization,F,76,13,63,0,0.17105263157894737
+deepseek/deepseek-v4.1-flash-1017,C,ME03_S,Capitalization,S,76,0,76,0,0.0
+deepseek/deepseek-v4.1-flash-1017,C,ME03_I,Capitalization,I,76,13,63,0,0.17105263157894737
+deepseek/deepseek-v4.1-flash-1017,C,X01,Other identifiable writing target,residual,76,51,25,0,0.6710526315789473
+deepseek/deepseek-v4.1-flash-1017,C,X02,Nonspecific evaluation of writing,residual,76,62,14,0,0.8157894736842105
+deepseek/deepseek-v4.1-flash-1017,C,X03,Person-directed comment,residual,76,7,69,0,0.09210526315789473
+z-ai/glm-5.3,R1,AR01_F,Thesis and position,F,76,76,0,0,1.0
+z-ai/glm-5.3,R1,AR01_S,Thesis and position,S,76,68,8,0,0.8947368421052632
+z-ai/glm-5.3,R1,AR01_I,Thesis and position,I,76,35,41,0,0.4605263157894737
+z-ai/glm-5.3,R1,AR02_F,Supporting claims,F,75,61,14,1,0.8133333333333334
+z-ai/glm-5.3,R1,AR02_S,Supporting claims,S,75,46,29,1,0.6133333333333333
+z-ai/glm-5.3,R1,AR02_I,Supporting claims,I,75,19,56,1,0.25333333333333335
+z-ai/glm-5.3,R1,AR03_F,Evidence,F,76,76,0,0,1.0
+z-ai/glm-5.3,R1,AR03_S,Evidence,S,76,27,49,0,0.35526315789473684
+z-ai/glm-5.3,R1,AR03_I,Evidence,I,76,73,3,0,0.9605263157894737
+z-ai/glm-5.3,R1,AR04_F,Attribution and citations,F,76,55,21,0,0.7236842105263158
+z-ai/glm-5.3,R1,AR04_S,Attribution and citations,S,76,5,71,0,0.06578947368421052
+z-ai/glm-5.3,R1,AR04_I,Attribution and citations,I,76,47,29,0,0.618421052631579
+z-ai/glm-5.3,R1,AR05_F,Reasoning,F,76,76,0,0,1.0
+z-ai/glm-5.3,R1,AR05_S,Reasoning,S,76,48,28,0,0.631578947368421
+z-ai/glm-5.3,R1,AR05_I,Reasoning,I,76,70,6,0,0.9210526315789473
+z-ai/glm-5.3,R1,AR06_F,Opposing views,F,75,75,0,1,1.0
+z-ai/glm-5.3,R1,AR06_S,Opposing views,S,75,62,13,1,0.8266666666666667
+z-ai/glm-5.3,R1,AR06_I,Opposing views,I,75,26,49,1,0.3466666666666667
+z-ai/glm-5.3,R1,AR07_F,Response to opposition,F,76,75,1,0,0.9868421052631579
+z-ai/glm-5.3,R1,AR07_S,Response to opposition,S,76,29,47,0,0.3815789473684211
+z-ai/glm-5.3,R1,AR07_I,Response to opposition,I,76,58,18,0,0.7631578947368421
+z-ai/glm-5.3,R1,OR01_F,Overall structure,F,76,74,2,0,0.9736842105263158
+z-ai/glm-5.3,R1,OR01_S,Overall structure,S,76,65,11,0,0.8552631578947368
+z-ai/glm-5.3,R1,OR01_I,Overall structure,I,76,51,25,0,0.6710526315789473
+z-ai/glm-5.3,R1,OR02_F,Paragraph organization,F,74,54,20,2,0.7297297297297297
+z-ai/glm-5.3,R1,OR02_S,Paragraph organization,S,74,40,34,2,0.5405405405405406
+z-ai/glm-5.3,R1,OR02_I,Paragraph organization,I,74,20,54,2,0.2702702702702703
+z-ai/glm-5.3,R1,OR03_F,Connections and transitions,F,74,25,49,2,0.33783783783783783
+z-ai/glm-5.3,R1,OR03_S,Connections and transitions,S,74,23,51,2,0.3108108108108108
+z-ai/glm-5.3,R1,OR03_I,Connections and transitions,I,74,2,72,2,0.02702702702702703
+z-ai/glm-5.3,R1,LX01_F,Word choice and precision,F,75,66,9,1,0.88
+z-ai/glm-5.3,R1,LX01_S,Word choice and precision,S,76,23,53,0,0.3026315789473684
+z-ai/glm-5.3,R1,LX01_I,Word choice and precision,I,75,47,28,1,0.6266666666666667
+z-ai/glm-5.3,R1,LX02_F,Register and tone,F,76,24,52,0,0.3157894736842105
+z-ai/glm-5.3,R1,LX02_S,Register and tone,S,76,12,64,0,0.15789473684210525
+z-ai/glm-5.3,R1,LX02_I,Register and tone,I,76,13,63,0,0.17105263157894737
+z-ai/glm-5.3,R1,SE01_F,Sentence structure,F,75,23,52,1,0.30666666666666664
+z-ai/glm-5.3,R1,SE01_S,Sentence structure,S,75,5,70,1,0.06666666666666667
+z-ai/glm-5.3,R1,SE01_I,Sentence structure,I,75,18,57,1,0.24
+z-ai/glm-5.3,R1,SE02_F,Sentence clarity,F,76,24,52,0,0.3157894736842105
+z-ai/glm-5.3,R1,SE02_S,Sentence clarity,S,76,11,65,0,0.14473684210526316
+z-ai/glm-5.3,R1,SE02_I,Sentence clarity,I,76,14,62,0,0.18421052631578946
+z-ai/glm-5.3,R1,GR01_F,Grammar,F,75,54,21,1,0.72
+z-ai/glm-5.3,R1,GR01_S,Grammar,S,76,13,63,0,0.17105263157894737
+z-ai/glm-5.3,R1,GR01_I,Grammar,I,74,40,34,2,0.5405405405405406
+z-ai/glm-5.3,R1,ME01_F,Spelling,F,70,18,52,6,0.2571428571428571
+z-ai/glm-5.3,R1,ME01_S,Spelling,S,75,2,73,1,0.02666666666666667
+z-ai/glm-5.3,R1,ME01_I,Spelling,I,74,20,54,2,0.2702702702702703
+z-ai/glm-5.3,R1,ME02_F,Punctuation,F,76,9,67,0,0.11842105263157894
+z-ai/glm-5.3,R1,ME02_S,Punctuation,S,76,0,76,0,0.0
+z-ai/glm-5.3,R1,ME02_I,Punctuation,I,76,9,67,0,0.11842105263157894
+z-ai/glm-5.3,R1,ME03_F,Capitalization,F,76,3,73,0,0.039473684210526314
+z-ai/glm-5.3,R1,ME03_S,Capitalization,S,76,0,76,0,0.0
+z-ai/glm-5.3,R1,ME03_I,Capitalization,I,76,3,73,0,0.039473684210526314
+z-ai/glm-5.3,R1,X01,Other identifiable writing target,residual,76,34,42,0,0.4473684210526316
+z-ai/glm-5.3,R1,X02,Nonspecific evaluation of writing,residual,76,1,75,0,0.013157894736842105
+z-ai/glm-5.3,R1,X03,Person-directed comment,residual,76,0,76,0,0.0
+z-ai/glm-5.3,C,AR01_F,Thesis and position,F,74,74,0,2,1.0
+z-ai/glm-5.3,C,AR01_S,Thesis and position,S,74,65,9,2,0.8783783783783784
+z-ai/glm-5.3,C,AR01_I,Thesis and position,I,74,42,32,2,0.5675675675675675
+z-ai/glm-5.3,C,AR02_F,Supporting claims,F,75,74,1,1,0.9866666666666667
+z-ai/glm-5.3,C,AR02_S,Supporting claims,S,75,26,49,1,0.3466666666666667
+z-ai/glm-5.3,C,AR02_I,Supporting claims,I,75,65,10,1,0.8666666666666667
+z-ai/glm-5.3,C,AR03_F,Evidence,F,75,75,0,1,1.0
+z-ai/glm-5.3,C,AR03_S,Evidence,S,75,51,24,1,0.68
+z-ai/glm-5.3,C,AR03_I,Evidence,I,75,71,4,1,0.9466666666666667
+z-ai/glm-5.3,C,AR04_F,Attribution and citations,F,75,61,14,1,0.8133333333333334
+z-ai/glm-5.3,C,AR04_S,Attribution and citations,S,75,10,65,1,0.13333333333333333
+z-ai/glm-5.3,C,AR04_I,Attribution and citations,I,75,55,20,1,0.7333333333333333
+z-ai/glm-5.3,C,AR05_F,Reasoning,F,75,73,2,1,0.9733333333333334
+z-ai/glm-5.3,C,AR05_S,Reasoning,S,75,47,28,1,0.6266666666666667
+z-ai/glm-5.3,C,AR05_I,Reasoning,I,75,73,2,1,0.9733333333333334
+z-ai/glm-5.3,C,AR06_F,Opposing views,F,75,74,1,1,0.9866666666666667
+z-ai/glm-5.3,C,AR06_S,Opposing views,S,75,57,18,1,0.76
+z-ai/glm-5.3,C,AR06_I,Opposing views,I,75,58,17,1,0.7733333333333333
+z-ai/glm-5.3,C,AR07_F,Response to opposition,F,75,65,10,1,0.8666666666666667
+z-ai/glm-5.3,C,AR07_S,Response to opposition,S,75,32,43,1,0.4266666666666667
+z-ai/glm-5.3,C,AR07_I,Response to opposition,I,75,61,14,1,0.8133333333333334
+z-ai/glm-5.3,C,OR01_F,Overall structure,F,75,75,0,1,1.0
+z-ai/glm-5.3,C,OR01_S,Overall structure,S,75,69,6,1,0.92
+z-ai/glm-5.3,C,OR01_I,Overall structure,I,75,70,5,1,0.9333333333333333
+z-ai/glm-5.3,C,OR02_F,Paragraph organization,F,74,52,22,2,0.7027027027027027
+z-ai/glm-5.3,C,OR02_S,Paragraph organization,S,74,17,57,2,0.22972972972972974
+z-ai/glm-5.3,C,OR02_I,Paragraph organization,I,74,47,27,2,0.6351351351351351
+z-ai/glm-5.3,C,OR03_F,Connections and transitions,F,73,41,32,3,0.5616438356164384
+z-ai/glm-5.3,C,OR03_S,Connections and transitions,S,73,22,51,3,0.3013698630136986
+z-ai/glm-5.3,C,OR03_I,Connections and transitions,I,73,28,45,3,0.3835616438356164
+z-ai/glm-5.3,C,LX01_F,Word choice and precision,F,74,74,0,2,1.0
+z-ai/glm-5.3,C,LX01_S,Word choice and precision,S,74,13,61,2,0.17567567567567569
+z-ai/glm-5.3,C,LX01_I,Word choice and precision,I,74,71,3,2,0.9594594594594594
+z-ai/glm-5.3,C,LX02_F,Register and tone,F,72,45,27,4,0.625
+z-ai/glm-5.3,C,LX02_S,Register and tone,S,72,22,50,4,0.3055555555555556
+z-ai/glm-5.3,C,LX02_I,Register and tone,I,72,33,39,4,0.4583333333333333
+z-ai/glm-5.3,C,SE01_F,Sentence structure,F,75,52,23,1,0.6933333333333334
+z-ai/glm-5.3,C,SE01_S,Sentence structure,S,75,0,75,1,0.0
+z-ai/glm-5.3,C,SE01_I,Sentence structure,I,75,50,25,1,0.6666666666666666
+z-ai/glm-5.3,C,SE02_F,Sentence clarity,F,74,22,52,2,0.2972972972972973
+z-ai/glm-5.3,C,SE02_S,Sentence clarity,S,74,0,74,2,0.0
+z-ai/glm-5.3,C,SE02_I,Sentence clarity,I,74,22,52,2,0.2972972972972973
+z-ai/glm-5.3,C,GR01_F,Grammar,F,75,63,12,1,0.84
+z-ai/glm-5.3,C,GR01_S,Grammar,S,75,0,75,1,0.0
+z-ai/glm-5.3,C,GR01_I,Grammar,I,75,62,13,1,0.8266666666666667
+z-ai/glm-5.3,C,ME01_F,Spelling,F,74,33,41,2,0.44594594594594594
+z-ai/glm-5.3,C,ME01_S,Spelling,S,74,0,74,2,0.0
+z-ai/glm-5.3,C,ME01_I,Spelling,I,74,31,43,2,0.4189189189189189
+z-ai/glm-5.3,C,ME02_F,Punctuation,F,75,31,44,1,0.41333333333333333
+z-ai/glm-5.3,C,ME02_S,Punctuation,S,75,0,75,1,0.0
+z-ai/glm-5.3,C,ME02_I,Punctuation,I,75,31,44,1,0.41333333333333333
+z-ai/glm-5.3,C,ME03_F,Capitalization,F,75,9,66,1,0.12
+z-ai/glm-5.3,C,ME03_S,Capitalization,S,75,0,75,1,0.0
+z-ai/glm-5.3,C,ME03_I,Capitalization,I,75,9,66,1,0.12
+z-ai/glm-5.3,C,X01,Other identifiable writing target,residual,75,29,46,1,0.38666666666666666
+z-ai/glm-5.3,C,X02,Nonspecific evaluation of writing,residual,75,68,7,1,0.9066666666666666
+z-ai/glm-5.3,C,X03,Person-directed comment,residual,75,10,65,1,0.13333333333333333
+mistralai/mistral-large-4-0,R1,AR01_F,Thesis and position,F,76,76,0,0,1.0
+mistralai/mistral-large-4-0,R1,AR01_S,Thesis and position,S,76,69,7,0,0.9078947368421053
+mistralai/mistral-large-4-0,R1,AR01_I,Thesis and position,I,76,33,43,0,0.4342105263157895
+mistralai/mistral-large-4-0,R1,AR02_F,Supporting claims,F,76,68,8,0,0.8947368421052632
+mistralai/mistral-large-4-0,R1,AR02_S,Supporting claims,S,76,50,26,0,0.6578947368421053
+mistralai/mistral-large-4-0,R1,AR02_I,Supporting claims,I,76,18,58,0,0.23684210526315788
+mistralai/mistral-large-4-0,R1,AR03_F,Evidence,F,76,68,8,0,0.8947368421052632
+mistralai/mistral-large-4-0,R1,AR03_S,Evidence,S,76,40,36,0,0.5263157894736842
+mistralai/mistral-large-4-0,R1,AR03_I,Evidence,I,76,42,34,0,0.5526315789473685
+mistralai/mistral-large-4-0,R1,AR04_F,Attribution and citations,F,76,17,59,0,0.2236842105263158
+mistralai/mistral-large-4-0,R1,AR04_S,Attribution and citations,S,76,7,69,0,0.09210526315789473
+mistralai/mistral-large-4-0,R1,AR04_I,Attribution and citations,I,76,7,69,0,0.09210526315789473
+mistralai/mistral-large-4-0,R1,AR05_F,Reasoning,F,76,76,0,0,1.0
+mistralai/mistral-large-4-0,R1,AR05_S,Reasoning,S,76,50,26,0,0.6578947368421053
+mistralai/mistral-large-4-0,R1,AR05_I,Reasoning,I,76,53,23,0,0.6973684210526315
+mistralai/mistral-large-4-0,R1,AR06_F,Opposing views,F,76,76,0,0,1.0
+mistralai/mistral-large-4-0,R1,AR06_S,Opposing views,S,76,71,5,0,0.9342105263157895
+mistralai/mistral-large-4-0,R1,AR06_I,Opposing views,I,76,14,62,0,0.18421052631578946
+mistralai/mistral-large-4-0,R1,AR07_F,Response to opposition,F,76,74,2,0,0.9736842105263158
+mistralai/mistral-large-4-0,R1,AR07_S,Response to opposition,S,76,33,43,0,0.4342105263157895
+mistralai/mistral-large-4-0,R1,AR07_I,Response to opposition,I,76,44,32,0,0.5789473684210527
+mistralai/mistral-large-4-0,R1,OR01_F,Overall structure,F,76,74,2,0,0.9736842105263158
+mistralai/mistral-large-4-0,R1,OR01_S,Overall structure,S,76,51,25,0,0.6710526315789473
+mistralai/mistral-large-4-0,R1,OR01_I,Overall structure,I,76,49,27,0,0.6447368421052632
+mistralai/mistral-large-4-0,R1,OR02_F,Paragraph organization,F,74,54,20,2,0.7297297297297297
+mistralai/mistral-large-4-0,R1,OR02_S,Paragraph organization,S,74,22,52,2,0.2972972972972973
+mistralai/mistral-large-4-0,R1,OR02_I,Paragraph organization,I,74,36,38,2,0.4864864864864865
+mistralai/mistral-large-4-0,R1,OR03_F,Connections and transitions,F,71,33,38,5,0.4647887323943662
+mistralai/mistral-large-4-0,R1,OR03_S,Connections and transitions,S,71,21,50,5,0.29577464788732394
+mistralai/mistral-large-4-0,R1,OR03_I,Connections and transitions,I,71,11,60,5,0.15492957746478872
+mistralai/mistral-large-4-0,R1,LX01_F,Word choice and precision,F,75,68,7,1,0.9066666666666666
+mistralai/mistral-large-4-0,R1,LX01_S,Word choice and precision,S,75,7,68,1,0.09333333333333334
+mistralai/mistral-large-4-0,R1,LX01_I,Word choice and precision,I,75,61,14,1,0.8133333333333334
+mistralai/mistral-large-4-0,R1,LX02_F,Register and tone,F,75,45,30,1,0.6
+mistralai/mistral-large-4-0,R1,LX02_S,Register and tone,S,75,4,71,1,0.05333333333333334
+mistralai/mistral-large-4-0,R1,LX02_I,Register and tone,I,75,41,34,1,0.5466666666666666
+mistralai/mistral-large-4-0,R1,SE01_F,Sentence structure,F,76,16,60,0,0.21052631578947367
+mistralai/mistral-large-4-0,R1,SE01_S,Sentence structure,S,76,0,76,0,0.0
+mistralai/mistral-large-4-0,R1,SE01_I,Sentence structure,I,76,16,60,0,0.21052631578947367
+mistralai/mistral-large-4-0,R1,SE02_F,Sentence clarity,F,76,14,62,0,0.18421052631578946
+mistralai/mistral-large-4-0,R1,SE02_S,Sentence clarity,S,76,3,73,0,0.039473684210526314
+mistralai/mistral-large-4-0,R1,SE02_I,Sentence clarity,I,76,11,65,0,0.14473684210526316
+mistralai/mistral-large-4-0,R1,GR01_F,Grammar,F,74,54,20,2,0.7297297297297297
+mistralai/mistral-large-4-0,R1,GR01_S,Grammar,S,75,6,69,1,0.08
+mistralai/mistral-large-4-0,R1,GR01_I,Grammar,I,74,50,24,2,0.6756756756756757
+mistralai/mistral-large-4-0,R1,ME01_F,Spelling,F,72,22,50,4,0.3055555555555556
+mistralai/mistral-large-4-0,R1,ME01_S,Spelling,S,75,0,75,1,0.0
+mistralai/mistral-large-4-0,R1,ME01_I,Spelling,I,72,22,50,4,0.3055555555555556
+mistralai/mistral-large-4-0,R1,ME02_F,Punctuation,F,76,15,61,0,0.19736842105263158
+mistralai/mistral-large-4-0,R1,ME02_S,Punctuation,S,76,0,76,0,0.0
+mistralai/mistral-large-4-0,R1,ME02_I,Punctuation,I,76,15,61,0,0.19736842105263158
+mistralai/mistral-large-4-0,R1,ME03_F,Capitalization,F,76,5,71,0,0.06578947368421052
+mistralai/mistral-large-4-0,R1,ME03_S,Capitalization,S,76,0,76,0,0.0
+mistralai/mistral-large-4-0,R1,ME03_I,Capitalization,I,76,5,71,0,0.06578947368421052
+mistralai/mistral-large-4-0,R1,X01,Other identifiable writing target,residual,76,26,50,0,0.34210526315789475
+mistralai/mistral-large-4-0,R1,X02,Nonspecific evaluation of writing,residual,76,1,75,0,0.013157894736842105
+mistralai/mistral-large-4-0,R1,X03,Person-directed comment,residual,76,0,76,0,0.0
+mistralai/mistral-large-4-0,C,AR01_F,Thesis and position,F,76,75,1,0,0.9868421052631579
+mistralai/mistral-large-4-0,C,AR01_S,Thesis and position,S,76,58,18,0,0.7631578947368421
+mistralai/mistral-large-4-0,C,AR01_I,Thesis and position,I,76,56,20,0,0.7368421052631579
+mistralai/mistral-large-4-0,C,AR02_F,Supporting claims,F,76,74,2,0,0.9736842105263158
+mistralai/mistral-large-4-0,C,AR02_S,Supporting claims,S,76,32,44,0,0.42105263157894735
+mistralai/mistral-large-4-0,C,AR02_I,Supporting claims,I,76,74,2,0,0.9736842105263158
+mistralai/mistral-large-4-0,C,AR03_F,Evidence,F,76,76,0,0,1.0
+mistralai/mistral-large-4-0,C,AR03_S,Evidence,S,76,49,27,0,0.6447368421052632
+mistralai/mistral-large-4-0,C,AR03_I,Evidence,I,76,72,4,0,0.9473684210526315
+mistralai/mistral-large-4-0,C,AR04_F,Attribution and citations,F,76,59,17,0,0.7763157894736842
+mistralai/mistral-large-4-0,C,AR04_S,Attribution and citations,S,76,2,74,0,0.02631578947368421
+mistralai/mistral-large-4-0,C,AR04_I,Attribution and citations,I,76,55,21,0,0.7236842105263158
+mistralai/mistral-large-4-0,C,AR05_F,Reasoning,F,76,76,0,0,1.0
+mistralai/mistral-large-4-0,C,AR05_S,Reasoning,S,76,43,33,0,0.5657894736842105
+mistralai/mistral-large-4-0,C,AR05_I,Reasoning,I,76,76,0,0,1.0
+mistralai/mistral-large-4-0,C,AR06_F,Opposing views,F,76,76,0,0,1.0
+mistralai/mistral-large-4-0,C,AR06_S,Opposing views,S,76,54,22,0,0.7105263157894737
+mistralai/mistral-large-4-0,C,AR06_I,Opposing views,I,76,72,4,0,0.9473684210526315
+mistralai/mistral-large-4-0,C,AR07_F,Response to opposition,F,76,63,13,0,0.8289473684210527
+mistralai/mistral-large-4-0,C,AR07_S,Response to opposition,S,76,20,56,0,0.2631578947368421
+mistralai/mistral-large-4-0,C,AR07_I,Response to opposition,I,76,58,18,0,0.7631578947368421
+mistralai/mistral-large-4-0,C,OR01_F,Overall structure,F,76,76,0,0,1.0
+mistralai/mistral-large-4-0,C,OR01_S,Overall structure,S,76,57,19,0,0.75
+mistralai/mistral-large-4-0,C,OR01_I,Overall structure,I,76,75,1,0,0.9868421052631579
+mistralai/mistral-large-4-0,C,OR02_F,Paragraph organization,F,76,61,15,0,0.8026315789473685
+mistralai/mistral-large-4-0,C,OR02_S,Paragraph organization,S,76,6,70,0,0.07894736842105263
+mistralai/mistral-large-4-0,C,OR02_I,Paragraph organization,I,76,58,18,0,0.7631578947368421
+mistralai/mistral-large-4-0,C,OR03_F,Connections and transitions,F,76,76,0,0,1.0
+mistralai/mistral-large-4-0,C,OR03_S,Connections and transitions,S,76,29,47,0,0.3815789473684211
+mistralai/mistral-large-4-0,C,OR03_I,Connections and transitions,I,76,71,5,0,0.9342105263157895
+mistralai/mistral-large-4-0,C,LX01_F,Word choice and precision,F,75,75,0,1,1.0
+mistralai/mistral-large-4-0,C,LX01_S,Word choice and precision,S,76,12,64,0,0.15789473684210525
+mistralai/mistral-large-4-0,C,LX01_I,Word choice and precision,I,76,76,0,0,1.0
+mistralai/mistral-large-4-0,C,LX02_F,Register and tone,F,75,65,10,1,0.8666666666666667
+mistralai/mistral-large-4-0,C,LX02_S,Register and tone,S,76,22,54,0,0.2894736842105263
+mistralai/mistral-large-4-0,C,LX02_I,Register and tone,I,76,64,12,0,0.8421052631578947
+mistralai/mistral-large-4-0,C,SE01_F,Sentence structure,F,74,51,23,2,0.6891891891891891
+mistralai/mistral-large-4-0,C,SE01_S,Sentence structure,S,74,2,72,2,0.02702702702702703
+mistralai/mistral-large-4-0,C,SE01_I,Sentence structure,I,74,46,28,2,0.6216216216216216
+mistralai/mistral-large-4-0,C,SE02_F,Sentence clarity,F,76,11,65,0,0.14473684210526316
+mistralai/mistral-large-4-0,C,SE02_S,Sentence clarity,S,76,1,75,0,0.013157894736842105
+mistralai/mistral-large-4-0,C,SE02_I,Sentence clarity,I,76,10,66,0,0.13157894736842105
+mistralai/mistral-large-4-0,C,GR01_F,Grammar,F,76,61,15,0,0.8026315789473685
+mistralai/mistral-large-4-0,C,GR01_S,Grammar,S,76,0,76,0,0.0
+mistralai/mistral-large-4-0,C,GR01_I,Grammar,I,76,60,16,0,0.7894736842105263
+mistralai/mistral-large-4-0,C,ME01_F,Spelling,F,76,41,35,0,0.5394736842105263
+mistralai/mistral-large-4-0,C,ME01_S,Spelling,S,76,1,75,0,0.013157894736842105
+mistralai/mistral-large-4-0,C,ME01_I,Spelling,I,76,39,37,0,0.5131578947368421
+mistralai/mistral-large-4-0,C,ME02_F,Punctuation,F,76,42,34,0,0.5526315789473685
+mistralai/mistral-large-4-0,C,ME02_S,Punctuation,S,76,1,75,0,0.013157894736842105
+mistralai/mistral-large-4-0,C,ME02_I,Punctuation,I,76,41,35,0,0.5394736842105263
+mistralai/mistral-large-4-0,C,ME03_F,Capitalization,F,76,9,67,0,0.11842105263157894
+mistralai/mistral-large-4-0,C,ME03_S,Capitalization,S,76,0,76,0,0.0
+mistralai/mistral-large-4-0,C,ME03_I,Capitalization,I,76,9,67,0,0.11842105263157894
+mistralai/mistral-large-4-0,C,X01,Other identifiable writing target,residual,76,34,42,0,0.4473684210526316
+mistralai/mistral-large-4-0,C,X02,Nonspecific evaluation of writing,residual,76,67,9,0,0.881578947368421
+mistralai/mistral-large-4-0,C,X03,Person-directed comment,residual,76,12,64,0,0.15789473684210525
+,H,AR01_F,Thesis and position,F,76,70,6,0,0.9210526315789473
+,H,AR01_S,Thesis and position,S,76,41,35,0,0.5394736842105263
+,H,AR01_I,Thesis and position,I,76,34,42,0,0.4473684210526316
+,H,AR02_F,Supporting claims,F,76,61,15,0,0.8026315789473685
+,H,AR02_S,Supporting claims,S,76,27,49,0,0.35526315789473684
+,H,AR02_I,Supporting claims,I,76,40,36,0,0.5263157894736842
+,H,AR03_F,Evidence,F,76,50,26,0,0.6578947368421053
+,H,AR03_S,Evidence,S,76,42,34,0,0.5526315789473685
+,H,AR03_I,Evidence,I,76,30,46,0,0.39473684210526316
+,H,AR04_F,Attribution and citations,F,76,2,74,0,0.02631578947368421
+,H,AR04_S,Attribution and citations,S,76,2,74,0,0.02631578947368421
+,H,AR04_I,Attribution and citations,I,76,0,76,0,0.0
+,H,AR05_F,Reasoning,F,75,65,10,1,0.8666666666666667
+,H,AR05_S,Reasoning,S,75,48,27,1,0.64
+,H,AR05_I,Reasoning,I,75,33,42,1,0.44
+,H,AR06_F,Opposing views,F,76,45,31,0,0.5921052631578947
+,H,AR06_S,Opposing views,S,76,37,39,0,0.4868421052631579
+,H,AR06_I,Opposing views,I,76,8,68,0,0.10526315789473684
+,H,AR07_F,Response to opposition,F,76,53,23,0,0.6973684210526315
+,H,AR07_S,Response to opposition,S,76,33,43,0,0.4342105263157895
+,H,AR07_I,Response to opposition,I,76,13,63,0,0.17105263157894737
+,H,OR01_F,Overall structure,F,72,55,17,4,0.7638888888888888
+,H,OR01_S,Overall structure,S,72,41,31,4,0.5694444444444444
+,H,OR01_I,Overall structure,I,72,35,37,4,0.4861111111111111
+,H,OR02_F,Paragraph organization,F,76,42,34,0,0.5526315789473685
+,H,OR02_S,Paragraph organization,S,76,19,57,0,0.25
+,H,OR02_I,Paragraph organization,I,76,23,53,0,0.3026315789473684
+,H,OR03_F,Connections and transitions,F,70,15,55,6,0.21428571428571427
+,H,OR03_S,Connections and transitions,S,70,15,55,6,0.21428571428571427
+,H,OR03_I,Connections and transitions,I,70,15,55,6,0.21428571428571427
+,H,LX01_F,Word choice and precision,F,76,27,49,0,0.35526315789473684
+,H,LX01_S,Word choice and precision,S,76,12,64,0,0.15789473684210525
+,H,LX01_I,Word choice and precision,I,76,19,57,0,0.25
+,H,LX02_F,Register and tone,F,76,4,72,0,0.05263157894736842
+,H,LX02_S,Register and tone,S,76,0,76,0,0.0
+,H,LX02_I,Register and tone,I,76,4,72,0,0.05263157894736842
+,H,SE01_F,Sentence structure,F,76,23,53,0,0.3026315789473684
+,H,SE01_S,Sentence structure,S,76,8,68,0,0.10526315789473684
+,H,SE01_I,Sentence structure,I,76,15,61,0,0.19736842105263158
+,H,SE02_F,Sentence clarity,F,76,23,53,0,0.3026315789473684
+,H,SE02_S,Sentence clarity,S,76,8,68,0,0.10526315789473684
+,H,SE02_I,Sentence clarity,I,76,15,61,0,0.19736842105263158
+,H,GR01_F,Grammar,F,76,24,52,0,0.3157894736842105
+,H,GR01_S,Grammar,S,76,7,69,0,0.09210526315789473
+,H,GR01_I,Grammar,I,76,21,55,0,0.27631578947368424
+,H,ME01_F,Spelling,F,76,24,52,0,0.3157894736842105
+,H,ME01_S,Spelling,S,76,7,69,0,0.09210526315789473
+,H,ME01_I,Spelling,I,76,21,55,0,0.27631578947368424
+,H,ME02_F,Punctuation,F,76,0,76,0,0.0
+,H,ME02_S,Punctuation,S,76,0,76,0,0.0
+,H,ME02_I,Punctuation,I,76,0,76,0,0.0
+,H,ME03_F,Capitalization,F,76,0,76,0,0.0
+,H,ME03_S,Capitalization,S,76,0,76,0,0.0
+,H,ME03_I,Capitalization,I,76,0,76,0,0.0
+,H,X01,Other identifiable writing target,residual,76,32,44,0,0.42105263157894735
+,H,X02,Nonspecific evaluation of writing,residual,76,0,76,0,0.0
+,H,X03,Person-directed comment,residual,76,0,76,0,0.0

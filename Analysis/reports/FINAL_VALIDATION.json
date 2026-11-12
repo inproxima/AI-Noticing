@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-12T00:04:06.502196+00:00",
+  "question_cells_checked": 90972,
+  "matrix_feedback_rows": 1596,
+  "literal_evidence_checked": true,
+  "review_texts_match_frozen_feedback": true,
+  "all_primary_agreement_estimates_recomputed": 1140,
+  "html_local_links_checked": 19,
+  "javascript_syntax_checks": 3,
+  "full_57_question_matrix_unique": true,
+  "unresolved_labels_not_zero_filled": true,
+  "no_semantic_human_validation_claimed": true,
+  "budget_within_approved_cap": true
+}

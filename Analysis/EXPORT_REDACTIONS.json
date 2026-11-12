@@ -1,0 +1,50 @@
+[
+  {
+    "job_id": "b26614d6d746e74c60c8ef0f26f30c6396fb0f7f0683d671d80fc0445c9ded62",
+    "attempt": 1,
+    "field": "raw_response",
+    "replacement_count": 1,
+    "reason": "credential pattern in provider error payload",
+    "decision_changed": false
+  },
+  {
+    "job_id": "c393550ab3194d1ffeb9b7dcecdd92d7f9410787991ce011a6d8d06218d020f3",
+    "attempt": 1,
+    "field": "raw_response",
+    "replacement_count": 1,
+    "reason": "credential pattern in provider error payload",
+    "decision_changed": false
+  },
+  {
+    "job_id": "c7ef195e12dfbc950ef439ee7b701de10bf3d53f6556a8997bde10a2b1008250",
+    "attempt": 1,
+    "field": "raw_response",
+    "replacement_count": 1,
+    "reason": "credential pattern in provider error payload",
+    "decision_changed": false
+  },
+  {
+    "job_id": "cdcd2188f534e69c582268ee770b20dbf98ae51aa3d09ea33034756184d255a9",
+    "attempt": 1,
+    "field": "raw_response",
+    "replacement_count": 1,
+    "reason": "credential pattern in provider error payload",
+    "decision_changed": false
+  },
+  {
+    "job_id": "c6b3d4976c4cf41aaa5244ba1c49b3b3d5590d0404534de8ca5765fbe97e13a7",
+    "attempt": 1,
+    "field": "raw_response",
+    "replacement_count": 1,
+    "reason": "credential pattern in provider error payload",
+    "decision_changed": false
+  },
+  {
+    "job_id": "04f42d5058a36ac7f9feb7196ada77d7bdaee43fb02c997486f71f397624e0aa",
+    "attempt": 1,
+    "field": "raw_response",
+    "replacement_count": 1,
+    "reason": "credential pattern in provider error payload",
+    "decision_changed": false
+  }
+]

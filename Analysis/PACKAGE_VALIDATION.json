@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "feedback_texts": 1596,
+  "human_feedback_identical_in_RQ_folders": true,
+  "texts_match_original_hashes": true,
+  "question_cells": 90972,
+  "excluded_cells": 704,
+  "yes_evidence_exact": true,
+  "repository_markdown_links_resolve": true,
+  "credential_pattern_scan_passed": true,
+  "files_below_100_MiB": true,
+  "reproduction": "all 14 main and sensitivity CSVs reproduced byte-for-byte with code/reproduce.py",
+  "independent_human_validation_completed": false
+}

@@ -1,0 +1,59 @@
+Response to prompt
+1-Poor: The essay is off topic, and does not consider or respond to the prompt in any way.
+2-Developing: The essay addresses the topic, but the entire essay is not focused on the prompt. The author may get off topic at points.
+3-Proficient: The author responds to one, but not all parts of the prompt, but the entire essay is focused on the prompt.
+4-Excellent: The author responds to all parts of the prompt and the entire essay is focused on the prompt.
+
+Thesis
+1-Poor: The author did not include a statement that clearly showed the author’s stance for or against self-driving cars.
+2-Developing: The author provided a statement that somewhat showed the author’s stance for or against self-driving cars, though it may be unclear or only a restatement of the essay prompt.
+3-Proficient: The author provided a brief statement that reflects a thesis, and is indicative of the stance the author is taking toward self-driving cars.
+4-Excellent: The author provided a clear, nuanced and original statement that acted as a specific stance for or against self-driving cars.
+
+Claims
+1-Poor: The author’s claims are difficult to understand or locate.
+2-Developing: The author’s claims are present, but are unclear, not fully connected to the thesis or the reading, or the author makes only one claim multiple times.
+3-Proficient: The author makes multiple, distinct, and clear claims that align with either their thesis or the given reading, but not both.
+4-Excellent: The author makes multiple, distinct claims that are clear, and align with both their thesis statement and the given reading. They fully support the author’s argument.
+
+Evidence for Claims
+1-Poor: The author does not provide any evidence to support thesis/claims.
+2-Developing: Less than half of claims are supported with relevant or credible evidence or the connections between the evidence and the thesis/claims is not clear.
+3-Proficient: All claims have relevant supporting evidence, though that evidence may be brief or general. The source of the evidence is credible and acknowledged/cited where appropriate.
+4-Excellent: The author provides specific and convincing evidence for each claim, and most evidence is given through detailed personal examples, relevant direct quotations, or detailed examples from the provided reading. The source of the evidence is credible and acknowledged/cited where appropriate.
+
+Reasoning
+1-Poor: The author provides no reasoning for any of their claims.
+2-Developing: Less than half of claims are supported with reasoning or the reasoning is so brief, it essentially repeats the claim. Some reasoning may not appear logical or clear.
+3-Proficient: All claims are supported with reasoning that connect the evidence to the claim, though some may not be fully explained or difficult to follow.
+4-Excellent: All claims are supported with clear reasoning that shows thoughtful, elaborated analysis.
+
+Reordering / Organization
+1-Poor: The sequence of ideas/claims is difficult to follow and the essay does not have an introduction, conclusion, and body paragraphs that are organized clearly around distinct claims.
+2-Developing: The essay’s sequence of ideas is inconsistent, with some clear and some unclear progression of ideas OR the essay is missing a distinct introduction OR conclusion.
+3-Proficient: The essay has a clear introduction, body, and conclusion and a logical sequence of ideas, but each claim is not located in its own separate paragraph.
+4-Excellent: The essay has an introduction, body and conclusion and a logical sequence of ideas. Each paragraph makes a distinct claim.
+
+Rebuttal
+1-Poor: The essay does not include a rebuttal.
+2-Developing: The essay includes a rebuttal in the sense that it acknowledges another point of view, but does not explore possible reasons why this other viewpoint exists.
+3-Proficient: The essay includes a rebuttal in the form of an acknowledgement of a different point of view and reasons for that view, but does not explain why those reasons are incorrect or unconvincing.
+4-Excellent: The essay explains a different point of view and elaborates why it is not convincing or correct.
+
+Precision
+1-Poor: Throughout the essay, word choices are overly informal and general (e.g., “I don’t like self-driving cars because they have problems.”).
+2-Developing: Word choices are mostly overly general and informal, though at times they are specific.
+3-Proficient: Word choices are mostly specific though there may be a few word choices that make the meaning of the sentence vague.
+4-Excellent: Throughout the essay, word choices are specific and convey precise meanings (e.g., “Self-driving cars are dangerous because the technology is still not advanced enough to address the ethical decisions drivers must make.”)
+
+Fluency
+1-Poor: A majority of sentences are difficult to understand because of incorrect/ inappropriate word choices and sentence structure.
+2-Developing: A noticeable number of sentences are difficult to understand because of incorrect/ inappropriate word choices and sentence structure, although the author’s overall point is understandable.
+3-Proficient: Most sentences are clear because of correct and appropriate word choices and sentence structure.
+4-Excellent: All sentences are clear because of correct and appropriate word choices and sentence structure.
+
+Conventions/Gr- ammar/Spelling
+1-Poor: The author makes many grammatical or spelling errors throughout their piece that interfere with the meaning.
+2-Developing: The author makes many grammatical or spelling errors throughout their piece, though the errors rarely interfere with meaning.
+3-Proficient: The author makes few grammatical or spelling errors throughout their piece, and the errors do not interfere with meaning.
+4-Excellent: The author makes few or no grammatical or spelling errors throughout their piece, and the meaning is clear.

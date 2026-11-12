@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One feedback-content question",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "question_id",
+    "status",
+    "answer",
+    "feedback_quotes",
+    "note"
+  ],
+  "properties": {
+    "question_id": {
+      "type": "string",
+      "pattern": "^((AR0[1-7]|OR0[1-3]|LX0[1-2]|SE0[1-2]|GR01|ME0[1-3])_[FSI]|X0[1-3])$"
+    },
+    "status": {
+      "enum": [
+        "coded",
+        "missing_or_unreadable",
+        "needs_review"
+      ]
+    },
+    "answer": {
+      "enum": [
+        "yes",
+        "no",
+        null
+      ]
+    },
+    "feedback_quotes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "coded"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "answer": {
+            "enum": [
+              "yes",
+              "no"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "answer": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "answer": {
+            "const": "yes"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "feedback_quotes": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "answer": {
+            "const": "no"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "feedback_quotes": {
+            "maxItems": 0
+          }
+        }
+      }
+    }
+  ]
+}

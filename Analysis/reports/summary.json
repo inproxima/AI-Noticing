@@ -1,0 +1,32 @@
+{
+  "exported_at": "2026-11-12T00:02:42.949321+00:00",
+  "scheme": "feedback-agreement-v2.1-draft",
+  "coder": "openai/gpt-6.1-sol",
+  "feedback_texts": 1596,
+  "planned_questions": 90972,
+  "observed_questions": 90972,
+  "raw_status_counts": {
+    "completed": 90830,
+    "invalid_output": 82,
+    "refused": 57,
+    "truncated": 3
+  },
+  "attempts": 91111,
+  "reported_cost_usd": 383.73532087,
+  "accounted_cost_usd": 385.12952137,
+  "answer_counts": {
+    "yes": 47498,
+    "no": 43331,
+    "unresolved": 143
+  },
+  "mechanically_valid_binary_decisions": 90829,
+  "cross_question_conflicts": 187,
+  "analysis_excluded_cells": 704,
+  "export_validation_errors": 0,
+  "human_validation_completed": false,
+  "full_run_observed": true,
+  "dispatch_finished": true,
+  "all_api_judgments_preserved": true,
+  "evidence_silently_repaired": false,
+  "interpretation": "Provisional automated content codes; unresolved or conflicting codes are missing in derived analyses, never No."
+}

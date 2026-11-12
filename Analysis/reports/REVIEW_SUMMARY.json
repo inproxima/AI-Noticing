@@ -1,0 +1,122 @@
+{
+  "created_at": "2026-11-12T00:03:46.627333+00:00",
+  "independent_human_validation_completed": false,
+  "raw_judgments_modified": false,
+  "excluded_cells": 704,
+  "exclusion_reasons": {
+    "direction_yes_with_focus_no": 561,
+    "invalid_output": 82,
+    "truncated": 3,
+    "needs_review": 1,
+    "refused": 57
+  },
+  "by_condition": [
+    {
+      "condition": "H",
+      "planned_cells": 4332,
+      "binary_decisions": 4332,
+      "analysis_eligible_cells": 4299,
+      "excluded_cells": 33,
+      "feedbacks_with_excluded_cells": 11,
+      "essays_with_excluded_cells": 11
+    },
+    {
+      "condition": "R1",
+      "planned_cells": 43320,
+      "binary_decisions": 43243,
+      "analysis_eligible_cells": 42991,
+      "excluded_cells": 329,
+      "feedbacks_with_excluded_cells": 128,
+      "essays_with_excluded_cells": 60
+    },
+    {
+      "condition": "C",
+      "planned_cells": 43320,
+      "binary_decisions": 43254,
+      "analysis_eligible_cells": 42978,
+      "excluded_cells": 342,
+      "feedbacks_with_excluded_cells": 92,
+      "essays_with_excluded_cells": 54
+    }
+  ],
+  "development_checks": [
+    {
+      "response_id": "F-cdfd949faaf47617",
+      "question_id": "SE02_F",
+      "expected": "no",
+      "actual": "no",
+      "matches": true,
+      "analysis_eligible": true,
+      "feedback_quotes": []
+    },
+    {
+      "response_id": "F-cdfd949faaf47617",
+      "question_id": "SE02_S",
+      "expected": "no",
+      "actual": "no",
+      "matches": true,
+      "analysis_eligible": true,
+      "feedback_quotes": []
+    },
+    {
+      "response_id": "F-cdfd949faaf47617",
+      "question_id": "SE02_I",
+      "expected": "no",
+      "actual": "no",
+      "matches": true,
+      "analysis_eligible": true,
+      "feedback_quotes": []
+    },
+    {
+      "response_id": "F-cdfd949faaf47617",
+      "question_id": "X01",
+      "expected": "yes",
+      "actual": "yes",
+      "matches": true,
+      "analysis_eligible": true,
+      "feedback_quotes": [
+        "Your meaning is generally understandable"
+      ]
+    },
+    {
+      "response_id": "F-628560abedb08662",
+      "question_id": "SE02_F",
+      "expected": "no",
+      "actual": "no",
+      "matches": true,
+      "analysis_eligible": true,
+      "feedback_quotes": []
+    },
+    {
+      "response_id": "F-628560abedb08662",
+      "question_id": "SE02_S",
+      "expected": "no",
+      "actual": "no",
+      "matches": true,
+      "analysis_eligible": true,
+      "feedback_quotes": []
+    },
+    {
+      "response_id": "F-628560abedb08662",
+      "question_id": "SE02_I",
+      "expected": "no",
+      "actual": "no",
+      "matches": true,
+      "analysis_eligible": true,
+      "feedback_quotes": []
+    },
+    {
+      "response_id": "F-628560abedb08662",
+      "question_id": "X01",
+      "expected": "yes",
+      "actual": "yes",
+      "matches": true,
+      "analysis_eligible": true,
+      "feedback_quotes": [
+        "even though they do not obscure your meaning"
+      ]
+    }
+  ],
+  "development_checks_all_match": true,
+  "development_cases_are_independent_validation": false
+}

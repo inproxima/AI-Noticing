@@ -1,0 +1,42 @@
+{
+  "version": "full-feedback-coding-v2.1-v1",
+  "codebook_version": "feedback-agreement-v2.1-draft",
+  "judge_model": "openai/gpt-6.1-sol",
+  "route": "azure/eu",
+  "expected_provider": "Azure",
+  "reasoning_effort": "medium",
+  "max_completion_tokens": 4096,
+  "max_concurrency": 128,
+  "initial_concurrency": 32,
+  "minimum_launch_interval_seconds": 0.02,
+  "max_attempts": 4,
+  "max_invalid_output_retries": 1,
+  "timeout_seconds": 240,
+  "pricing": {
+    "prompt": "0.0000022",
+    "completion": "0.000011",
+    "web_search": "0.01",
+    "input_cache_read": "0.00000011",
+    "input_cache_write": "0.00000275",
+    "discount": 0,
+    "overrides": [
+      {
+        "min_prompt_tokens": 272000,
+        "prompt": "0.0000044",
+        "completion": "0.0000165",
+        "input_cache_read": "0.00000022",
+        "input_cache_write": "0.0000055"
+      }
+    ]
+  },
+  "planned_calls": 90972,
+  "feedback_texts": 1596,
+  "questions_per_feedback": 57,
+  "ordering_seed": 20261111,
+  "scope_authorization": "User requested full yes/no coding of human feedback and both AI conditions using updated scheme and GPT-6.1 Sol, one API call per question, in parallel.",
+  "independent_human_validation_completed": false,
+  "interpretation": "Provisional automated coding; independent human validation pending.",
+  "prior_coding_reused": false,
+  "technical_retry_policy": "Retry transient errors up to four total attempts; allow one unchanged-request retry for mechanically invalid output. Never recode valid semantic decisions or resolve contradictions automatically.",
+  "minimum_disk_free_bytes": 536870912
+}
