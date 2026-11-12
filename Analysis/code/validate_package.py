@@ -41,7 +41,7 @@ for p in files:
     target=link.split('#')[0]
     if not (p.parent/target).exists() and (p.parent/target) not in [a/'PACKAGE_MANIFEST.json',a/'PACKAGE_VALIDATION.json']:missing.append((str(p.relative_to(P)),link))
 assert not missing,missing
-validation={'passed':True,'feedback_texts':1596,'human_feedback_identical_in_RQ_folders':True,'texts_match_original_hashes':True,'question_cells':90972,'excluded_cells':704,'yes_evidence_exact':True,'repository_markdown_links_resolve':True,'credential_pattern_scan_passed':True,'files_below_100_MiB':True,'reproduction':'all 14 main and sensitivity CSVs reproduced byte-for-byte with code/reproduce.py','independent_human_validation_completed':False}
+validation={'passed':True,'feedback_texts':1596,'human_feedback_identical_in_RQ_folders':True,'texts_match_original_hashes':True,'question_cells':90972,'excluded_cells':704,'yes_evidence_exact':True,'repository_markdown_links_resolve':True,'credential_pattern_scan_passed':True,'files_below_100_MiB':True,'reproduction':'all 12 main and sensitivity CSVs reproduced byte-for-byte with code/reproduce.py','independent_human_validation_completed':False}
 (a/'PACKAGE_VALIDATION.json').write_text(json.dumps(validation,indent=2)+'\n')
 files=[p for p in P.rglob('*') if p.is_file() and '.git' not in p.parts and '__pycache__' not in p.parts and p.name!='PACKAGE_MANIFEST.json']
 manifest={'scope':'Active H/R1/C study; legacy/development runs excluded','files':{str(p.relative_to(P)):{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted(files)}}

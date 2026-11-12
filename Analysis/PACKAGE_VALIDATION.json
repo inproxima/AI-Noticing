@@ -9,6 +9,6 @@
   "repository_markdown_links_resolve": true,
   "credential_pattern_scan_passed": true,
   "files_below_100_MiB": true,
-  "reproduction": "all 14 main and sensitivity CSVs reproduced byte-for-byte with code/reproduce.py",
+  "reproduction": "all 12 main and sensitivity CSVs reproduced byte-for-byte with code/reproduce.py",
   "independent_human_validation_completed": false
 }

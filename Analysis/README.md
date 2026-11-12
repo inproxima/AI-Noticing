@@ -14,7 +14,7 @@ From the repository root, install `Analysis/code/requirements.txt` in your Pytho
 python3 Analysis/code/reproduce.py
 ```
 
-This recomputes the main and first-essay-excluded analyses with 5,000 shared whole-essay bootstrap draws and compares all 14 CSV tables byte-for-byte. No API calls or keys are needed. Python 3.13 and NumPy were used for the packaged reproduction check. The statistical implementation is preserved; only its file locations and I/O adapter were made portable. Raw coding and original generation are not rerun.
+This recomputes the main and first-essay-excluded analyses with 5,000 shared whole-essay bootstrap draws and compares all 12 CSV tables byte-for-byte. No API calls or keys are needed. Python 3.13 and NumPy were used for the packaged reproduction check. The statistical implementation is preserved; only its file locations and I/O adapter were made portable. Raw coding and original generation are not rerun.
 
 [Research-paper outline](PAPER_OUTLINE.md) · [Source dataset provenance](dataset_provenance.json) · [Dataset license](DATA_LICENSE.md)
 
