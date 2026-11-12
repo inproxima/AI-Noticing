@@ -16,6 +16,8 @@ python3 Analysis/code/reproduce.py
 
 This recomputes the main and first-essay-excluded analyses with 5,000 shared whole-essay bootstrap draws and compares all 12 CSV tables byte-for-byte. No API calls or keys are needed. Python 3.13 and NumPy were used for the packaged reproduction check. The statistical implementation is preserved; only its file locations and I/O adapter were made portable. Raw coding and original generation are not rerun.
 
+[Remaining work and writing sequence](NEXT_STEPS.md)
+
 [Research-paper outline](PAPER_OUTLINE.md) · [Source dataset provenance](dataset_provenance.json) · [Dataset license](DATA_LICENSE.md)
 
 Export note: credential-like text was redacted from six provider error payloads in the raw coding-attempt archive. No feedback text, coding answer, or supporting excerpt was changed. See [redaction audit](EXPORT_REDACTIONS.json). The source workspace retains the original records.

@@ -10,5 +10,16 @@
   "credential_pattern_scan_passed": true,
   "files_below_100_MiB": true,
   "reproduction": "all 12 main and sensitivity CSVs reproduced byte-for-byte with code/reproduce.py",
-  "independent_human_validation_completed": false
+  "independent_human_validation_completed": false,
+  "documentation_update": {
+    "local_date": "2026-11-11",
+    "changed_documents": [
+      "README.md",
+      "Analysis/README.md",
+      "Analysis/PAPER_OUTLINE.md",
+      "Analysis/NEXT_STEPS.md"
+    ],
+    "relative_links_checked": 106,
+    "statistical_data_or_code_changed": false
+  }
 }

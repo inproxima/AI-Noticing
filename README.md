@@ -92,6 +92,8 @@ Independent human coding reliability has **not** been established. Other limitat
 
 ## Paper development
 
+The [remaining-work plan](Analysis/NEXT_STEPS.md) separates work needed to validate the findings from optional extensions and identifies sections we can draft now.
+
 A proposed [research-paper outline](Analysis/PAPER_OUTLINE.md) links each planned section and table to repository evidence and identifies remaining work. Before publication claims, independently validate the coding across sources/models, adjudicate inconsistencies in a separately versioned layer, and rerun the analysis. The optional strict whole-human-judgment matching and repeatability supplements have not been run and must not be presented as completed findings.
 
 ## Integrity and reuse
