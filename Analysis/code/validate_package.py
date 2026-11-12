@@ -1,6 +1,6 @@
 """Validate the portable release and write its file inventory."""
 from pathlib import Path
-import csv,json,hashlib,re,gzip
+import csv,json,hashlib,re,gzip,zipfile
 P=Path(__file__).resolve().parents[2]
 def lines(p):return [json.loads(x) for x in p.read_text().splitlines() if x]
 def rows(p):return list(csv.DictReader(p.open()))
@@ -29,7 +29,11 @@ missing=[];secret=re.compile(r'(?:sk-or-v1-[a-f0-9]{40,}|gh[pousr]_[A-Za-z0-9]{3
 files=[p for p in P.rglob('*') if p.is_file() and '.git' not in p.parts and '__pycache__' not in p.parts]
 for p in files:
  assert p.stat().st_size<100*1024*1024,p
- if p.suffix=='.gz':
+ if p.suffix=='.zip':
+  with zipfile.ZipFile(p) as archive:
+   assert archive.testzip() is None,p
+   for name in archive.namelist():assert not secret.search(archive.read(name).decode('utf-8')),p
+ elif p.suffix=='.gz':
   with gzip.open(p,'rt') as f:
    for line in f:assert not secret.search(line),p
  else:

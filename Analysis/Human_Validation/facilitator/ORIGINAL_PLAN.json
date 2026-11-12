@@ -1,0 +1,160 @@
+{
+  "seed": 20261111,
+  "status": "planned_not_conducted",
+  "maximum_texts_per_reviewer": 20,
+  "minimum_independent_reviewers": 2,
+  "calibration_texts": [
+    "F-81568edfafe1f114",
+    "F-cdfd949faaf47617",
+    "F-fa1c1680af1cc457",
+    "F-4335de39b94eb2db"
+  ],
+  "heldout_texts": [
+    {
+      "response_id": "F-4ecdfc03e07a2d2a",
+      "writer_id": "2018argrewrite_3",
+      "condition": "H",
+      "model_id": null,
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-d44dfe641cc3f750",
+      "writer_id": "2018argrewrite_81",
+      "condition": "H",
+      "model_id": null,
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-7703e2842f384505",
+      "writer_id": "2018argrewrite_39",
+      "condition": "H",
+      "model_id": null,
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-8621f93fefc7f0d7",
+      "writer_id": "2018argrewrite_100",
+      "condition": "H",
+      "model_id": null,
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-29e4de4189684fb7",
+      "writer_id": "2018argrewrite_64",
+      "condition": "H",
+      "model_id": null,
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-3e3d22918979eb72",
+      "writer_id": "2018argrewrite_79",
+      "condition": "H",
+      "model_id": null,
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-22845d26b069b2c5",
+      "writer_id": "2018argrewrite_38",
+      "condition": "R1",
+      "model_id": "openai/gpt-6.1-sol",
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-d6ae50a5983db5a0",
+      "writer_id": "2018argrewrite_33",
+      "condition": "R1",
+      "model_id": "mistralai/mistral-large-4-0",
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-9d520e4523bcab65",
+      "writer_id": "2018argrewrite_2",
+      "condition": "R1",
+      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-8f975186b728e077",
+      "writer_id": "2018argrewrite_41",
+      "condition": "R1",
+      "model_id": "anthropic/claude-opus-5.5",
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-8551ea535383fde6",
+      "writer_id": "2018argrewrite_27",
+      "condition": "R1",
+      "model_id": "z-ai/glm-5.3",
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-bbeb1544ace1742a",
+      "writer_id": "2018argrewrite_60",
+      "condition": "C",
+      "model_id": "google/gemini-4-argon",
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-9a7c86a9f6d41ba0",
+      "writer_id": "2018argrewrite_68",
+      "condition": "C",
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-3137e64a2a17c75f",
+      "writer_id": "2018argrewrite_40",
+      "condition": "C",
+      "model_id": "google/gemini-3.8-flash",
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-f7f1886e23122795",
+      "writer_id": "2018argrewrite_73",
+      "condition": "C",
+      "model_id": "openai/gpt-6-astra",
+      "text_status": "available",
+      "labels_status": "not_collected"
+    },
+    {
+      "response_id": "F-6dea3e007d06db5d",
+      "writer_id": "2018argrewrite_102",
+      "condition": "C",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "text_status": "available",
+      "labels_status": "not_collected"
+    }
+  ],
+  "development_essays": [
+    "2018argrewrite_1",
+    "2018argrewrite_8",
+    "2018argrewrite_14",
+    "2018argrewrite_20",
+    "2018argrewrite_29",
+    "2018argrewrite_32",
+    "2018argrewrite_44",
+    "2018argrewrite_70",
+    "2018argrewrite_78",
+    "2018argrewrite_82",
+    "2018argrewrite_83"
+  ],
+  "heldout_eligible_essays": 65,
+  "caution": "16 held-out texts cannot establish reliability for all rare codes; expand reviewer coverage or narrow claims.",
+  "release_rule": "All held-out feedback texts are now available. Freeze the calibrated instrument before revealing held-out coding labels. Independent human labels have not been collected.",
+  "repeatability_audit": "Stratified 10% of completed texts; 57 independent repeated questions per selected text; separately budgeted.",
+  "parent_plan": "/Users/soroushm4/Documents/ChatGPT/AI Noticing/study_protocol_v2/validation_plan.json"
+}

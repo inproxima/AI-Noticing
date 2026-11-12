@@ -1,0 +1,39 @@
+{
+  "version": "human-validation-v1",
+  "local_date": "2026-11-11",
+  "status": "prepared_no_human_answers_collected",
+  "seed": 20261111,
+  "calibration_texts": 4,
+  "validation_texts": 60,
+  "validation_essays": 60,
+  "validation_by_source": {
+    "C": 20,
+    "H": 20,
+    "R1": 20
+  },
+  "ai_texts_per_model_per_condition": 2,
+  "validation_questions_per_reviewer": 3420,
+  "calibration_questions_per_reviewer": 228,
+  "resolution_questions_per_reviewer": 704,
+  "resolution_feedback_texts": 231,
+  "unresolved_cells": 143,
+  "conflicting_triples": 187,
+  "source_balanced_not_population_proportional": true,
+  "all_prior_16_heldout_texts_retained": true,
+  "development_essays_excluded": [
+    "2018argrewrite_1",
+    "2018argrewrite_14",
+    "2018argrewrite_20",
+    "2018argrewrite_29",
+    "2018argrewrite_32",
+    "2018argrewrite_44",
+    "2018argrewrite_70",
+    "2018argrewrite_78",
+    "2018argrewrite_8",
+    "2018argrewrite_82",
+    "2018argrewrite_83"
+  ],
+  "selection_uses_ai_codes": false,
+  "limitations": "Initial validation panel, not guaranteed precision for rare questions or per-model reliability; report source strata separately. Earlier heldout selection retained; expanded selection sampled without replacement by metadata, one feedback per essay. Calibration is excluded from heldout estimates.",
+  "amendment": "Expands original four calibration + sixteen heldout plan; former 20-text planning cap superseded for this prepared package. No reviewer labels collected and no paid calls made."
+}

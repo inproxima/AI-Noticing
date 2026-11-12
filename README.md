@@ -90,6 +90,10 @@ The full coding run reported US$383.73532087 in charges; conservative accounting
 
 Independent human coding reliability has **not** been established. Other limitations include one historical human reference per essay, shared use of Sol as coder and one generator, broad category overlap rather than exact issue identity, generation variability not estimated, unequal feedback breadth/length, provider refusals, unresolved codes, missing reading context, and complete-case exclusions. The study does not establish feedback quality, student learning, revision uptake, or a pure rubric effect.
 
+## Human validation materials
+
+[Two-reviewer packets and instructions](Analysis/Human_Validation/README.md) are prepared: four calibration texts, 60 source-balanced validation texts, and a separate 704-cell resolution task. No human labels have yet been collected. The audited unresolved count is 143 (not 123), alongside 187 conflicting triples. Distribute only the reviewer ZIPs during independent coding; coordinator files expose original AI labels.
+
 ## Paper development
 
 The [remaining-work plan](Analysis/NEXT_STEPS.md) separates work needed to validate the findings from optional extensions and identifies sections we can draft now.

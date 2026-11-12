@@ -15,6 +15,10 @@ Updated 11 November 2026. **We can begin writing now.** The data collection and 
 
 These are sufficient to draft the introduction, completed portions of the methods, and a clearly labeled provisional results section. Final abstract, conclusions, and publication tables should follow validation.
 
+## Materials now prepared
+
+The [human-validation package](Human_Validation/README.md) now supplies four calibration texts and 60 held-out texts for each of two reviewers, blank forms and CSVs, and the separate 704-cell resolution workflow. The original sixteen held-out cases are retained in the expanded panel. This prepares the work; it does not complete human validation, adjudication, or establish adequate precision for rare categories.
+
 ## Required work for the planned paper
 
 | Priority | Work | What must be produced | Why it matters |

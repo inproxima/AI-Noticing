@@ -6,6 +6,10 @@
 
 [Codebook](CODEBOOK.md), [exact question bank](codebook.frozen.json), [coder system prompt](SYSTEM_PROMPT.txt), [answer schema](local_response.schema.json), [coding settings](config.json), [job/request hashes](jobs.jsonl), [raw coding attempts](reports/RAW_ATTEMPTS.jsonl.gz), [mechanical validation](reports/FINAL_VALIDATION.json).
 
+## Human validation
+
+[Reviewer materials, instructions, sample design, and resolution workflow](Human_Validation/README.md) are prepared for two reviewers. Independent human validation remains pending.
+
 ## Reproduce offline
 
 From the repository root, install `Analysis/code/requirements.txt` in your Python environment, then run:

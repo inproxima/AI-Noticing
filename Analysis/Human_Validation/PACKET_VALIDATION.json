@@ -1,0 +1,22 @@
+{
+  "form_functional_checks_passed": true,
+  "status": "ready_to_share_with_sample_size_and_blinding_caveats",
+  "human_labels_collected": false,
+  "validation_texts": 60,
+  "calibration_texts": 4,
+  "validation_cells_per_reviewer": 3420,
+  "resolution_cells_per_reviewer": 704,
+  "source_balanced": true,
+  "development_essays_excluded": true,
+  "prior_16_heldout_retained": true,
+  "identical_case_sets_for_reviewers": true,
+  "all_answer_fields_blank": true,
+  "full_feedback_matches_frozen_sources": true,
+  "exact_question_rules_preserved": true,
+  "source_metadata_and_ai_labels_absent_from_reviewer_rows": true,
+  "all_704_flagged_cells_in_resolution_forms": true,
+  "javascript_syntax_checks": 6,
+  "reviewer_archives_exclude_coordinator_files": true,
+  "independent_human_validation_completed": false,
+  "caveat": "Initial balanced panel; rare categories and individual-model precision not established. Feedback wording may reveal source cues. Form logic separately checked with a mock DOM; no claim of visual browser validation."
+}
